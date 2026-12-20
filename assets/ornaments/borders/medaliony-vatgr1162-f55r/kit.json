@@ -1,0 +1,17 @@
+{
+  "period_px": 214,
+  "rapport_px": 213,
+  "rapport_periods": 1,
+  "height_px": 153,
+  "match": 0.58,
+  "cap_px": 342,
+  "cap_shift_px": -6,
+  "id": "medaliony-vatgr1162-f55r",
+  "format": "lychnos-border-kit/1",
+  "files": {
+    "rapport": "raport.png",
+    "start": "nachalo.png",
+    "end": "konec.png"
+  },
+  "source": "Vat. gr. 1162 (Гомилии Иакова Коккиновафского), л. 55r, верхняя полоса рамки заставки (BAV)"
+}

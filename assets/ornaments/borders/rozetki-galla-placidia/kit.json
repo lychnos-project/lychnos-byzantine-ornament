@@ -1,0 +1,17 @@
+{
+  "period_px": 1800,
+  "rapport_px": 1800,
+  "rapport_periods": 1,
+  "height_px": 700,
+  "match": 1.0,
+  "cap_px": 0,
+  "cap_shift_px": 0,
+  "id": "rozetki-galla-placidia",
+  "format": "lychnos-border-kit/1",
+  "files": {
+    "rapport": "raport.png",
+    "start": null,
+    "end": null
+  },
+  "source": "Мавзолей Галлы Плацидии, Равенна, ок. 425–450, свод у входа; фото Ввласенко, Wikimedia Commons, CC BY-SA 3.0"
+}

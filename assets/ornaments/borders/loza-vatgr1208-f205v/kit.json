@@ -1,0 +1,17 @@
+{
+  "period_px": 229,
+  "rapport_px": 232,
+  "rapport_periods": 1,
+  "height_px": 356,
+  "match": 0.55,
+  "cap_px": 224,
+  "cap_shift_px": 2,
+  "id": "loza-vatgr1208-f205v",
+  "format": "lychnos-border-kit/1",
+  "files": {
+    "rapport": "raport.png",
+    "start": "nachalo.png",
+    "end": "konec.png"
+  },
+  "source": "Vat. gr. 1208 (Праксапостол), л. 205v, верхняя перекладина П-образной заставки (BAV)"
+}

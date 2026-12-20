@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="utf-8">
+<title>{{TITLE_PLAIN}}</title>
+<style>
+@font-face { font-family: "Ponomar"; src: url("{{FONTS}}/Ponomar-Regular.ttf"); }
+@font-face { font-family: "EB Garamond"; src: url("{{FONTS}}/EBGaramond-Regular.ttf"); }
+@font-face { font-family: "EB Garamond"; font-style: italic; src: url("{{FONTS}}/EBGaramond-Italic.ttf"); }
+@font-face { font-family: "GFS Didot"; src: url("{{FONTS}}/GFSDidot-Regular.ttf"); }
+:root {
+  --parchment: #E1D4BB;   /* фон: тон расчищенного пергамена */
+  --ink: #2A1C12;
+  --cinnabar: #A8243A;    /* карминная киноварь, как в рукописи */
+  --gold: #8C6420;
+}
+@page { size: A5; margin: 0; }
+html, body { margin: 0; }
+body { background: var(--parchment); color: var(--ink);
+       font-family: "EB Garamond", "GFS Didot", serif;
+       -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 148mm; height: 210mm; box-sizing: border-box; padding: 9mm 13mm 6mm; display: flex; flex-direction: column; overflow: hidden; }
+/* --- заставка с заглавием в четырёхлистнике --- */
+.head { position: relative; width: {{HEAD_WIDTH}}; margin: 0 auto; }
+.head img { width: 100%; display: block; }
+.head .title { position: absolute; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; text-align: center;
+  left: {{TB_LEFT}}%; right: {{TB_RIGHT}}%; top: {{TB_TOP}}%; bottom: {{TB_BOTTOM}}%; }
+.title h1 { font-family: "Ponomar", serif; font-weight: normal; color: var(--cinnabar);
+  font-size: {{TITLE_SIZE}}; line-height: 1.05; margin: 0; }
+.title p { margin: 1mm 0 0; font-size: 8pt; font-style: italic; line-height: 1.2; }
+/* --- виньетка вместо большой заставки --- */
+.vignette { width: 70%; display: block; margin: 0 auto 2mm; }
+.plain-title { text-align: center; }
+.plain-title h1 { font-family: "Ponomar", serif; font-weight: normal; color: var(--cinnabar); font-size: 24pt; margin: 0; }
+.plain-title p { margin: 1mm 0 0; font-style: italic; font-size: 10pt; }
+/* --- текст --- */
+.troparion { font-family: "Ponomar", serif; color: var(--cinnabar); text-align: center;
+  font-size: 12.5pt; line-height: 1.3; margin: 4mm 6mm 3mm; }
+.text { font-size: 11pt; line-height: 1.4; text-align: justify; hyphens: auto; }
+.text p { margin: 0 0 2mm; }
+.text p.first::first-letter { font-family: "Ponomar", serif; color: var(--cinnabar);
+  float: left; font-size: 30pt; line-height: .9; padding: .8mm 1.4mm 0 0; }
+.text h2 { font-family: "Ponomar", serif; font-weight: normal; color: var(--cinnabar);
+  font-size: 13pt; text-align: center; margin: 3mm 0 2mm; }
+.border { height: 6mm; background: url("{{BORDER}}") center / 100% 100% no-repeat; margin: 3mm 0; }
+.tail { width: 42%; display: block; margin: 3mm auto 0; }
+.foot { margin-top: auto; padding-top: 2mm; text-align: center; font-size: 7.5pt; font-style: italic; }
+.foot .credit { display: block; font-size: 6.5pt; opacity: .75; margin-top: .6mm; }
+</style>
+</head>
+<body><div class="page">
+{{HEADER}}
+{{TROPARION}}
+<div class="text">
+{{BODY}}
+</div>
+{{TAIL}}
+<div class="foot">{{FOOTER}}<span class="credit">{{CREDIT}}</span></div>
+</div></body>
+</html>

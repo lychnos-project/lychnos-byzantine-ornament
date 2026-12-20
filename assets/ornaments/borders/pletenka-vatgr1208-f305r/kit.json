@@ -1,0 +1,17 @@
+{
+  "period_px": 108,
+  "rapport_px": 114,
+  "rapport_periods": 1,
+  "height_px": 368,
+  "match": 0.58,
+  "cap_px": 0,
+  "cap_shift_px": 0,
+  "id": "pletenka-vatgr1208-f305r",
+  "format": "lychnos-border-kit/1",
+  "files": {
+    "rapport": "raport.png",
+    "start": null,
+    "end": null
+  },
+  "source": "Vat. gr. 1208 (Праксапостол), л. 305r, верхняя перекладина П-образной заставки (BAV)"
+}

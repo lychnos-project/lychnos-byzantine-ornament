@@ -1,0 +1,17 @@
+{
+  "period_px": 75,
+  "rapport_px": 225,
+  "rapport_periods": 3,
+  "height_px": 109,
+  "match": 0.74,
+  "cap_px": 74,
+  "cap_shift_px": 1,
+  "id": "cvety-vatgr1156-f2r",
+  "format": "lychnos-border-kit/1",
+  "files": {
+    "rapport": "raport.png",
+    "start": "nachalo.png",
+    "end": "konec.png"
+  },
+  "source": "Vat. gr. 1156, л. 2r, верхняя полоса рамки заставки (BAV)"
+}

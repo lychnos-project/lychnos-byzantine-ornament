@@ -1,0 +1,1213 @@
+{
+ "schema": "lychnos-catalog/2",
+ "source": {
+  "manuscript": "Vat. gr. 1156 (Евангелие-апракос, лекционарий ℓ 120), XI–XII вв., Константинополь",
+  "folio": "2r",
+  "repository": "Biblioteca Apostolica Vaticana",
+  "url": "https://digi.vatlib.it/view/MSS_Vat.gr.1156",
+  "credit_ru": "Орнамент: Vat. gr. 1156, л. 2r (Ватиканская апостольская библиотека). Реставрация: Lychnos.",
+  "credit_en": "Ornament: Vat. gr. 1156, fol. 2r (Biblioteca Apostolica Vaticana). Restoration: Lychnos."
+ },
+ "sources": {
+  "vatgr1156": {
+   "manuscript": "Vat. gr. 1156 (Евангелие-апракос, лекционарий ℓ 120)",
+   "century": "XI–XII",
+   "period": "Comnenian",
+   "origin": "Константинополь",
+   "repository": "Biblioteca Apostolica Vaticana",
+   "url": "https://digi.vatlib.it/view/MSS_Vat.gr.1156",
+   "short": "Vat. gr. 1156"
+  },
+  "vatgr1162": {
+   "manuscript": "Vat. gr. 1162 (Гомилии Иакова Коккиновафского)",
+   "century": "XII (ок. 1125–1150)",
+   "period": "Comnenian",
+   "origin": "Константинополь",
+   "repository": "Biblioteca Apostolica Vaticana",
+   "url": "https://digi.vatlib.it/view/MSS_Vat.gr.1162",
+   "short": "Vat. gr. 1162"
+  },
+  "vatgr1208": {
+   "manuscript": "Vat. gr. 1208 (Праксапостол)",
+   "century": "XIII (конец)",
+   "period": "Palaiologan",
+   "origin": "",
+   "repository": "Biblioteca Apostolica Vaticana",
+   "url": "https://digi.vatlib.it/view/MSS_Vat.gr.1208",
+   "short": "Vat. gr. 1208"
+  },
+  "galla-placidia": {
+   "monument": "Мавзолей Галлы Плацидии, мозаика свода у входа",
+   "century": "V (ок. 425–450)",
+   "period": "Early Christian",
+   "origin": "Равенна",
+   "repository": "Равенна, мавзолей Галлы Плацидии (in situ)",
+   "photo": "Ввласенко, Wikimedia Commons, CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Detail_of_the_mosaic_on_the_entrance_ceiling._Mausoleum_of_Galla_Placidia._Ravenna,_Italy.jpg",
+   "license": "CC BY-SA 3.0 (снимок); наша обработка на тех же условиях",
+   "short": "Галла Плацидия, Равенна",
+   "credit_ru": "Мозаика: мавзолей Галлы Плацидии, Равенна, V в. Фото: Ввласенко (Wikimedia Commons, CC BY-SA 3.0). Обработка: Lychnos, CC BY-SA 3.0.",
+   "credit_en": "Mosaic: Mausoleum of Galla Placidia, Ravenna, 5th c. Photo: Ввласенко (Wikimedia Commons, CC BY-SA 3.0). Processing: Lychnos, CC BY-SA 3.0."
+  }
+ },
+ "roles": {
+  "headpiece": "заставка (П-образная или прямоугольная)",
+  "band": "заставка-полоса",
+  "border": "бордюр (набор: раппорт + начало + конец)",
+  "initial": "буквица",
+  "tailpiece": "концовка",
+  "cross": "крест, разделитель",
+  "vignette": "виньетка (самостоятельная сцена)",
+  "frame": "рамка (собирается из бордюра)",
+  "corner": "угольник",
+  "background": "фон-раппорт: плитка, которая повторяется без шва (сайт, обложка, поля листка)"
+ },
+ "styles": {
+  "petal": {
+   "name_ru": "Лепестковый, торжественный",
+   "synonyms": [
+    "лепестковый",
+    "торжественный",
+    "золотой",
+    "эмалевый",
+    "комниновский",
+    "цветочный"
+   ],
+   "look": "золотой фон, синие и зелёные «эмалевые» лепестки, пальметты, медальоны",
+   "era": "XI–XII вв., Константинополь"
+  },
+  "interlace": {
+   "name_ru": "Плетёный",
+   "synonyms": [
+    "плетёный",
+    "плетёнка",
+    "узлы",
+    "геометрический",
+    "витой"
+   ],
+   "look": "плетёнка, петли, узлы, геометрия",
+   "era": "X и XIII вв."
+  },
+  "vine": {
+   "name_ru": "Растительный (лоза и побеги)",
+   "synonyms": [
+    "растительный",
+    "лоза",
+    "виноградный",
+    "побеги",
+    "травный"
+   ],
+   "look": "круги побегов, трилистники, крины, вьющаяся лоза",
+   "era": "XIII–XIV вв., палеологовское время"
+  },
+  "mosaic": {
+   "name_ru": "Мозаичный (равеннский)",
+   "synonyms": [
+    "мозаика",
+    "мозаичный",
+    "смальта",
+    "равеннский",
+    "раннехристианский",
+    "лазурь и золото",
+    "звёздное небо"
+   ],
+   "look": "тёмная лазурь, золотая смальта, розетки и звёзды; видна фактура кубиков",
+   "era": "V–VI вв., Равенна",
+   "note": "единственный стиль, где тёмный фон допустим: мозаика идёт по краям страницы или в шапке сайта, текст всегда на светлой панели"
+  }
+ },
+ "page_background": "#E1D4BB",
+ "ornaments": [
+  {
+   "id": "zastavka-chetyrehlistnik",
+   "file": "zastavka-chetyrehlistnik.png",
+   "kind": "headpiece",
+   "size_px": [
+    1400,
+    1310
+   ],
+   "description": "Большая заставка: золотое поле с растительным узором, птицы у источника жизни, угловые побеги, колонки. В центре пустой четырёхлистник для своего заглавия.",
+   "title_box_pct": {
+    "left": 29.1,
+    "top": 39.9,
+    "right": 68.5,
+    "bottom": 82.6
+   },
+   "use": "титульная страница, первая страница листка, праздничное издание",
+   "density": "rich",
+   "scale": "large",
+   "role": "headpiece",
+   "style": "petal",
+   "motifs": [
+    "четырёхлистник",
+    "побег",
+    "птицы у источника",
+    "пальметта"
+   ],
+   "source": "vatgr1156",
+   "folio": "2r",
+   "catalog_id": "LYX-0001"
+  },
+  {
+   "id": "zastavka-pascha",
+   "file": "zastavka-pascha.png",
+   "kind": "headpiece",
+   "size_px": [
+    1400,
+    1310
+   ],
+   "description": "Та же заставка с подлинным греческим заглавием золотом: «Τῇ ἁγίᾳ καὶ μεγάλῃ κυριακῇ τοῦ Πάσχα. Ἐκ τοῦ κατὰ Ἰωάννην εὐαγγέλιον» (Во святую и великую неделю Пасхи. От Иоанна Евангелие).",
+   "use": "только пасхальные издания",
+   "density": "rich",
+   "scale": "large",
+   "role": "headpiece",
+   "style": "petal",
+   "motifs": [
+    "четырёхлистник",
+    "побег",
+    "птицы у источника",
+    "пальметта"
+   ],
+   "source": "vatgr1156",
+   "folio": "2r",
+   "catalog_id": "LYX-0001"
+  },
+  {
+   "id": "cvety-vatgr1156-f2r",
+   "kind": "border",
+   "size_px": [
+    224,
+    109
+   ],
+   "description": "Бордюр: розовые цветки и зелёные листья между синими шевронами, на золоте, синие линейки. Хранится как набор: раппорт + начало + конец (формат lychnos-border-kit/1).",
+   "use": "разделитель разделов, полоса вверху или внизу страницы, рамка блока",
+   "density": "medium",
+   "scale": "small",
+   "kit": "borders/cvety-vatgr1156-f2r",
+   "note": "Собирать только через scripts/build_border.py; целую полосу не повторять.",
+   "role": "border",
+   "style": "petal",
+   "motifs": [
+    "лепесток",
+    "побег",
+    "зигзаг"
+   ],
+   "source": "vatgr1156",
+   "folio": "2r",
+   "catalog_id": "LYX-0001"
+  },
+  {
+   "id": "istochnik-s-pticami",
+   "file": "istochnik-s-pticami.png",
+   "kind": "vignette",
+   "size_px": [
+    960,
+    378
+   ],
+   "description": "Источник жизни: две птицы пьют из фонтана, по сторонам ещё две птицы.",
+   "use": "концовка, виньетка над заголовком раздела, скромное украшение вместо большой заставки",
+   "density": "light",
+   "scale": "medium",
+   "role": "vignette",
+   "also_roles": [
+    "tailpiece"
+   ],
+   "style": "petal",
+   "motifs": [
+    "птицы у источника",
+    "птицы"
+   ],
+   "source": "vatgr1156",
+   "folio": "2r",
+   "catalog_id": "LYX-0001"
+  },
+  {
+   "id": "medaliony-vatgr1162-f55r",
+   "kit": "borders/medaliony-vatgr1162-f55r",
+   "kind": "border",
+   "size_px": [
+    213,
+    153
+   ],
+   "description": "Фриз из медальонов с шестилепестковыми розетками (синие и тёмно-зелёные попеременно), бутоны, золотые жгуты на киновари. Vat. gr. 1162 (Гомилии Иакова Коккиновафского), ок. 1125–1150, л. 55r.",
+   "use": "полоса вверху или внизу страницы, рамка блока; торжественно",
+   "density": "medium",
+   "scale": "small",
+   "note": "Собирать только через scripts/build_border.py.",
+   "role": "border",
+   "style": "petal",
+   "motifs": [
+    "медальон",
+    "розетка",
+    "бутон"
+   ],
+   "source": "vatgr1162",
+   "folio": "55r",
+   "catalog_id": "LYX-0004"
+  },
+  {
+   "id": "loza-vatgr1208-f205v",
+   "kit": "borders/loza-vatgr1208-f205v",
+   "kind": "border",
+   "size_px": [
+    232,
+    356
+   ],
+   "description": "Лоза: два ряда кругов из сплетённых побегов, в кругах синие трилистники на золоте, киноварная рамка с белым узором. Vat. gr. 1208 (Праксапостол), конец XIII в., л. 205v.",
+   "use": "широкая полоса, верх страницы, рамка; богатое убранство",
+   "density": "rich",
+   "scale": "medium",
+   "note": "Собирать только через scripts/build_border.py.",
+   "role": "border",
+   "style": "vine",
+   "motifs": [
+    "лоза",
+    "побег",
+    "трилистник"
+   ],
+   "source": "vatgr1208",
+   "folio": "205v",
+   "catalog_id": "LYX-0008"
+  },
+  {
+   "id": "pletenka-vatgr1208-f305r",
+   "kit": "borders/pletenka-vatgr1208-f305r",
+   "kind": "border",
+   "size_px": [
+    114,
+    368
+   ],
+   "description": "Плетёнка: три ряда сердцевидных петель из синих стеблей с киноварными и тёмными пальметтами на золоте. Vat. gr. 1208 (Праксапостол), конец XIII в., л. 305r.",
+   "use": "широкая полоса, рамка; богатое убранство",
+   "density": "rich",
+   "scale": "medium",
+   "note": "Набор без концов (только раппорт): края полосы ставить под край листа или рамки.",
+   "role": "border",
+   "style": "interlace",
+   "motifs": [
+    "плетёнка",
+    "пальметта"
+   ],
+   "source": "vatgr1208",
+   "folio": "305r",
+   "catalog_id": "LYX-0009"
+  },
+  {
+   "id": "polosa-lepestki-vatgr1156-f333r",
+   "file": "polosa-lepestki-vatgr1156-f333r.png",
+   "kind": "band",
+   "role": "band",
+   "style": "petal",
+   "motifs": [
+    "лепесток",
+    "пальметта",
+    "капля"
+   ],
+   "source": "vatgr1156",
+   "folio": "333r",
+   "catalog_id": "LYX-0005",
+   "size_px": [
+    1380,
+    370
+   ],
+   "description": "Заставка-полоса в лепестковом стиле: синие сердцевидные лепестки и пальметты на золоте, навершия-капли по углам.",
+   "use": "над заголовком статьи или раздела, шапка сайта, малая заставка вместо большой",
+   "density": "medium",
+   "scale": "medium"
+  },
+  {
+   "id": "palmetta-vatgr1156-f68v",
+   "file": "palmetta-vatgr1156-f68v.png",
+   "kind": "tailpiece",
+   "role": "tailpiece",
+   "also_roles": [
+    "cross"
+   ],
+   "style": "petal",
+   "motifs": [
+    "пальметта",
+    "крин"
+   ],
+   "source": "vatgr1156",
+   "folio": "68v",
+   "catalog_id": "LYX-0006",
+   "size_px": [
+    350,
+    360
+   ],
+   "description": "Пальметта-навершие (крин) с конца креста, выписанного текстом.",
+   "use": "концовка; разделитель (пара пальметт по сторонам крестика)",
+   "density": "light",
+   "scale": "small"
+  },
+  {
+   "id": "vatgr1156-f70r-zastavka",
+   "file": "vatgr1156-f70r-zastavka.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "petal",
+   "motifs": [
+    "четырёхлистник",
+    "птицы",
+    "вазон",
+    "древо жизни",
+    "побег"
+   ],
+   "source": "vatgr1156",
+   "folio": "70r",
+   "size_px": [
+    1862,
+    1700
+   ],
+   "description": "вторая заставка с четырёхлистником, к Евангелию от Матфея",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "vatgr1156-f70r-zastavka.png",
+    "chistyj": "sloi/vatgr1156-f70r-zastavka_chistyj.webp",
+    "kraski": "sloi/vatgr1156-f70r-zastavka_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1156-f70r-bukvica-E",
+   "file": "vatgr1156-f70r-bukvica-E.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "птица",
+    "рука"
+   ],
+   "source": "vatgr1156",
+   "folio": "70r",
+   "size_px": [
+    686,
+    1266
+   ],
+   "description": "зооморфная Є с рукой и птицей",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1156-f70r-bukvica-E.png",
+    "chistyj": "sloi/vatgr1156-f70r-bukvica-E_chistyj.webp",
+    "kraski": "sloi/vatgr1156-f70r-bukvica-E_kraski.png"
+   },
+   "letter": "Є"
+  },
+  {
+   "id": "vatgr1156-f69v-ramka",
+   "file": "vatgr1156-f69v-ramka.png",
+   "kind": "frame",
+   "role": "frame",
+   "style": "petal",
+   "motifs": [
+    "лепесток",
+    "розетка"
+   ],
+   "source": "vatgr1156",
+   "folio": "69v",
+   "size_px": [
+    1772,
+    1844
+   ],
+   "description": "рамка миниатюры; брать только рамку, середину (миниатюру) не трогать",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "vatgr1156-f69v-ramka.png",
+    "chistyj": "sloi/vatgr1156-f69v-ramka_chistyj.webp",
+    "kraski": "sloi/vatgr1156-f69v-ramka_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1156-f304v-polosa",
+   "file": "vatgr1156-f304v-polosa.png",
+   "kind": "band",
+   "role": "band",
+   "style": "petal",
+   "motifs": [
+    "лепесток",
+    "капля"
+   ],
+   "source": "vatgr1156",
+   "folio": "304v",
+   "size_px": [
+    1424,
+    356
+   ],
+   "description": "полоса над «Месяц апрель»",
+   "scale": "medium",
+   "layers": {
+    "svezhiy": "vatgr1156-f304v-polosa.png",
+    "chistyj": "sloi/vatgr1156-f304v-polosa_chistyj.webp",
+    "kraski": "sloi/vatgr1156-f304v-polosa_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1156-f319v-polosa",
+   "file": "vatgr1156-f319v-polosa.png",
+   "kind": "band",
+   "role": "band",
+   "style": "petal",
+   "motifs": [
+    "завиток",
+    "треугольник"
+   ],
+   "source": "vatgr1156",
+   "folio": "319v",
+   "size_px": [
+    1412,
+    300
+   ],
+   "description": "полоса над «Месяц июль»",
+   "scale": "medium",
+   "layers": {
+    "svezhiy": "vatgr1156-f319v-polosa.png",
+    "chistyj": "sloi/vatgr1156-f319v-polosa_chistyj.webp",
+    "kraski": "sloi/vatgr1156-f319v-polosa_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1208-f15r-kovrik",
+   "file": "vatgr1208-f15r-kovrik.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "vine",
+   "motifs": [
+    "круг",
+    "четырёхлистник",
+    "крин"
+   ],
+   "source": "vatgr1208",
+   "folio": "15r",
+   "size_px": [
+    1129,
+    982
+   ],
+   "description": "заставка-коврик",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "vatgr1208-f15r-kovrik.png",
+    "chistyj": "sloi/vatgr1208-f15r-kovrik_chistyj.webp",
+    "kraski": "sloi/vatgr1208-f15r-kovrik_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1208-f167r-kovrik",
+   "file": "vatgr1208-f167r-kovrik.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "vine",
+   "motifs": [
+    "круг",
+    "пальметта",
+    "крин"
+   ],
+   "source": "vatgr1208",
+   "folio": "167r",
+   "size_px": [
+    1068,
+    903
+   ],
+   "description": "заставка-коврик",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "vatgr1208-f167r-kovrik.png",
+    "chistyj": "sloi/vatgr1208-f167r-kovrik_chistyj.webp",
+    "kraski": "sloi/vatgr1208-f167r-kovrik_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1208-f267v-P",
+   "file": "vatgr1208-f267v-P.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "interlace",
+   "motifs": [
+    "петля",
+    "пальметта"
+   ],
+   "source": "vatgr1208",
+   "folio": "267v",
+   "size_px": [
+    898,
+    425
+   ],
+   "description": "П-заставка",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "vatgr1208-f267v-P.png",
+    "chistyj": "sloi/vatgr1208-f267v-P_chistyj.webp",
+    "kraski": "sloi/vatgr1208-f267v-P_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1208-f281r-P",
+   "file": "vatgr1208-f281r-P.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "interlace",
+   "motifs": [
+    "петля",
+    "крин"
+   ],
+   "source": "vatgr1208",
+   "folio": "281r",
+   "size_px": [
+    1026,
+    480
+   ],
+   "description": "П-заставка",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "vatgr1208-f281r-P.png",
+    "chistyj": "sloi/vatgr1208-f281r-P_chistyj.webp",
+    "kraski": "sloi/vatgr1208-f281r-P_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1208-f294v-P",
+   "file": "vatgr1208-f294v-P.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "vine",
+   "motifs": [
+    "круг",
+    "цветок"
+   ],
+   "source": "vatgr1208",
+   "folio": "294v",
+   "size_px": [
+    928,
+    485
+   ],
+   "description": "П-заставка",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "vatgr1208-f294v-P.png",
+    "chistyj": "sloi/vatgr1208-f294v-P_chistyj.webp",
+    "kraski": "sloi/vatgr1208-f294v-P_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1208-f332v-P",
+   "file": "vatgr1208-f332v-P.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "vine",
+   "motifs": [
+    "круг",
+    "цветок"
+   ],
+   "source": "vatgr1208",
+   "folio": "332v",
+   "size_px": [
+    937,
+    472
+   ],
+   "description": "П-заставка",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "vatgr1208-f332v-P.png",
+    "chistyj": "sloi/vatgr1208-f332v-P_chistyj.webp",
+    "kraski": "sloi/vatgr1208-f332v-P_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1208-f113r-polosa",
+   "file": "vatgr1208-f113r-polosa.png",
+   "kind": "band",
+   "role": "band",
+   "style": "vine",
+   "motifs": [
+    "круг",
+    "пальметта"
+   ],
+   "source": "vatgr1208",
+   "folio": "113r",
+   "size_px": [
+    1828,
+    418
+   ],
+   "description": "заставка-полоса",
+   "scale": "medium",
+   "layers": {
+    "svezhiy": "vatgr1208-f113r-polosa.png",
+    "chistyj": "sloi/vatgr1208-f113r-polosa_chistyj.webp",
+    "kraski": "sloi/vatgr1208-f113r-polosa_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1208-f167r-krin",
+   "file": "vatgr1208-f167r-krin.png",
+   "kind": "tailpiece",
+   "role": "tailpiece",
+   "style": "vine",
+   "motifs": [
+    "крин"
+   ],
+   "source": "vatgr1208",
+   "folio": "167r",
+   "size_px": [
+    350,
+    358
+   ],
+   "description": "крин-навершие",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1208-f167r-krin.png",
+    "chistyj": "sloi/vatgr1208-f167r-krin_chistyj.webp",
+    "kraski": "sloi/vatgr1208-f167r-krin_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1208-f278v-razdelitel",
+   "file": "vatgr1208-f278v-razdelitel.png",
+   "kind": "cross",
+   "role": "cross",
+   "style": "vine",
+   "motifs": [
+    "ромб"
+   ],
+   "source": "vatgr1208",
+   "folio": "278v",
+   "size_px": [
+    1036,
+    202
+   ],
+   "description": "разделитель",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1208-f278v-razdelitel.png",
+    "chistyj": "sloi/vatgr1208-f278v-razdelitel_chistyj.webp",
+    "kraski": "sloi/vatgr1208-f278v-razdelitel_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1208-f111v-razdelitel",
+   "file": "vatgr1208-f111v-razdelitel.png",
+   "kind": "cross",
+   "role": "cross",
+   "style": "vine",
+   "motifs": [
+    "ромб"
+   ],
+   "source": "vatgr1208",
+   "folio": "111v",
+   "size_px": [
+    620,
+    194
+   ],
+   "description": "разделитель",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1208-f111v-razdelitel.png",
+    "chistyj": "sloi/vatgr1208-f111v-razdelitel_chistyj.webp",
+    "kraski": "sloi/vatgr1208-f111v-razdelitel_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1208-f155r-bukvica-E",
+   "file": "vatgr1208-f155r-bukvica-E.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "vine",
+   "motifs": [],
+   "source": "vatgr1208",
+   "folio": "155r",
+   "size_px": [
+    426,
+    406
+   ],
+   "description": "синяя Є Утраты эмали восстановлены (исключение).",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1208-f155r-bukvica-E.png",
+    "chistyj": "sloi/vatgr1208-f155r-bukvica-E_chistyj.webp",
+    "kraski": "sloi/vatgr1208-f155r-bukvica-E_kraski.png"
+   },
+   "restored": true,
+   "letter": "Є"
+  },
+  {
+   "id": "bukvica-T-vatgr1156-f76v",
+   "file": "bukvica-T-vatgr1156-f76v.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "лепесток",
+    "пальметта"
+   ],
+   "source": "vatgr1156",
+   "folio": "76v",
+   "size_px": [
+    580,
+    640
+   ],
+   "description": "Золотая буквица Τ с лазуритом (греч. Т; годится и для славянского Т).",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "bukvica-T-vatgr1156-f76v.png",
+    "chistyj": "sloi/bukvica-T-vatgr1156-f76v_chistyj.webp",
+    "kraski": "sloi/bukvica-T-vatgr1156-f76v_kraski.png"
+   },
+   "letter": "Т"
+  },
+  {
+   "id": "bukvica-E-vatgr1156-f23r",
+   "file": "bukvica-E-vatgr1156-f23r.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "лепесток"
+   ],
+   "source": "vatgr1156",
+   "folio": "23r",
+   "size_px": [
+    320,
+    740
+   ],
+   "description": "Золотая буквица Ε с лазуритом (греч. Е; годится и для славянского Е).",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "bukvica-E-vatgr1156-f23r.png",
+    "chistyj": "sloi/bukvica-E-vatgr1156-f23r_chistyj.webp",
+    "kraski": "sloi/bukvica-E-vatgr1156-f23r_kraski.png"
+   },
+   "letter": "Е"
+  },
+  {
+   "id": "vatgr1162-f3r-kovrik",
+   "file": "vatgr1162-f3r-kovrik.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "petal",
+   "motifs": [
+    "древо жизни",
+    "вазон",
+    "птицы",
+    "звери",
+    "побеги"
+   ],
+   "source": "vatgr1162",
+   "folio": "3r",
+   "size_px": [
+    1403,
+    956
+   ],
+   "description": "ковровая заставка к слову (Иаков Коккиновафский), л. 3r",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "vatgr1162-f3r-kovrik.png",
+    "chistyj": "sloi/vatgr1162-f3r-kovrik_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f3r-kovrik_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1162-f23r-kovrik",
+   "file": "vatgr1162-f23r-kovrik.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "petal",
+   "motifs": [
+    "круг",
+    "медальоны",
+    "розетка",
+    "пальметта"
+   ],
+   "source": "vatgr1162",
+   "folio": "23r",
+   "size_px": [
+    1458,
+    956
+   ],
+   "description": "ковровая заставка к слову (Иаков Коккиновафский), л. 23r",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "vatgr1162-f23r-kovrik.png",
+    "chistyj": "sloi/vatgr1162-f23r-kovrik_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f23r-kovrik_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1162-f55r-kovrik",
+   "file": "vatgr1162-f55r-kovrik.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "petal",
+   "motifs": [
+    "медальоны",
+    "побеги",
+    "птицы",
+    "звери",
+    "рамка в рамке"
+   ],
+   "source": "vatgr1162",
+   "folio": "55r",
+   "size_px": [
+    1574,
+    913
+   ],
+   "description": "ковровая заставка к слову (Иаков Коккиновафский), л. 55r",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "vatgr1162-f55r-kovrik.png",
+    "chistyj": "sloi/vatgr1162-f55r-kovrik_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f55r-kovrik_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1162-f83r-kovrik",
+   "file": "vatgr1162-f83r-kovrik.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "petal",
+   "motifs": [
+    "круги",
+    "звери",
+    "медальоны",
+    "сплетение"
+   ],
+   "source": "vatgr1162",
+   "folio": "83r",
+   "size_px": [
+    1448,
+    937
+   ],
+   "description": "ковровая заставка к слову (Иаков Коккиновафский), л. 83r",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "vatgr1162-f83r-kovrik.png",
+    "chistyj": "sloi/vatgr1162-f83r-kovrik_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f83r-kovrik_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1162-f134r-kovrik",
+   "file": "vatgr1162-f134r-kovrik.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "petal",
+   "motifs": [
+    "вазон",
+    "побеги",
+    "сетка",
+    "рамка в рамке"
+   ],
+   "source": "vatgr1162",
+   "folio": "134r",
+   "size_px": [
+    1548,
+    925
+   ],
+   "description": "ковровая заставка к слову (Иаков Коккиновафский), л. 134r",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "vatgr1162-f134r-kovrik.png",
+    "chistyj": "sloi/vatgr1162-f134r-kovrik_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f134r-kovrik_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1162-f23r-bukvica-C",
+   "file": "vatgr1162-f23r-bukvica-C.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "лоза",
+    "цветки"
+   ],
+   "source": "vatgr1162",
+   "folio": "23r",
+   "size_px": [
+    400,
+    580
+   ],
+   "description": "Є (лунная С) с цветочным узором",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f23r-bukvica-C.png",
+    "chistyj": "sloi/vatgr1162-f23r-bukvica-C_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f23r-bukvica-C_kraski.png"
+   },
+   "letter": "С"
+  },
+  {
+   "id": "vatgr1162-f83r-bukvica-P",
+   "file": "vatgr1162-f83r-bukvica-P.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "цветки",
+    "пальметты"
+   ],
+   "source": "vatgr1162",
+   "folio": "83r",
+   "size_px": [
+    524,
+    760
+   ],
+   "description": "Π с цветочным узором и пальметтами",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f83r-bukvica-P.png",
+    "chistyj": "sloi/vatgr1162-f83r-bukvica-P_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f83r-bukvica-P_kraski.png"
+   },
+   "letter": "П"
+  },
+  {
+   "id": "vatgr1162-f111r-bukvica-X",
+   "file": "vatgr1162-f111r-bukvica-X.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "птицы"
+   ],
+   "source": "vatgr1162",
+   "folio": "111r",
+   "size_px": [
+    480,
+    460
+   ],
+   "description": "Χ из двух птиц Не золочёная, рисунок пером с подцветкой; свежий слой сохраняет собственные краски.",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f111r-bukvica-X.png",
+    "chistyj": "sloi/vatgr1162-f111r-bukvica-X_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f111r-bukvica-X_kraski.png"
+   },
+   "letter": "Х"
+  },
+  {
+   "id": "vatgr1162-f55r-bukvica-F",
+   "file": "vatgr1162-f55r-bukvica-F.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "зайцы",
+    "пальметты",
+    "стебель"
+   ],
+   "source": "vatgr1162",
+   "folio": "55r",
+   "size_px": [
+    420,
+    800
+   ],
+   "description": "Φ: стебель с двумя зайцами Не золочёная, рисунок пером с подцветкой; свежий слой сохраняет собственные краски.",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f55r-bukvica-F.png",
+    "chistyj": "sloi/vatgr1162-f55r-bukvica-F_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f55r-bukvica-F_kraski.png"
+   },
+   "letter": "Ф"
+  },
+  {
+   "id": "vatgr1162-f16r-bukvica-E",
+   "file": "vatgr1162-f16r-bukvica-E.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "цветки"
+   ],
+   "source": "vatgr1162",
+   "folio": "16r",
+   "size_px": [
+    284,
+    300
+   ],
+   "description": "Є с крестовидным побегом",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f16r-bukvica-E.png",
+    "chistyj": "sloi/vatgr1162-f16r-bukvica-E_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f16r-bukvica-E_kraski.png"
+   },
+   "letter": "Є"
+  },
+  {
+   "id": "vatgr1162-f6r-bukvica-E",
+   "file": "vatgr1162-f6r-bukvica-E.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "птицы",
+    "заяц"
+   ],
+   "source": "vatgr1162",
+   "folio": "6r",
+   "size_px": [
+    280,
+    640
+   ],
+   "description": "Є из птиц и зайца Не золочёная, рисунок пером с подцветкой; свежий слой сохраняет собственные краски.",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f6r-bukvica-E.png",
+    "chistyj": "sloi/vatgr1162-f6r-bukvica-E_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f6r-bukvica-E_kraski.png"
+   },
+   "letter": "Є"
+  },
+  {
+   "id": "vatgr1162-f111r-kovrik",
+   "file": "vatgr1162-f111r-kovrik.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "petal",
+   "motifs": [
+    "сетка",
+    "крестики",
+    "медальоны"
+   ],
+   "source": "vatgr1162",
+   "folio": "111r",
+   "size_px": [
+    1460,
+    941
+   ],
+   "description": "ковровая заставка к слову (Иаков Коккиновафский), л. 111r",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "vatgr1162-f111r-kovrik.png",
+    "chistyj": "sloi/vatgr1162-f111r-kovrik_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f111r-kovrik_kraski.png"
+   }
+  },
+  {
+   "id": "mozaika-galla-rozetki-fon",
+   "file": "mozaika/galla-rozetki-fon.jpg",
+   "kind": "background",
+   "role": "background",
+   "style": "mosaic",
+   "motifs": [
+    "розетка",
+    "звезда",
+    "цветок",
+    "лазурь"
+   ],
+   "source": "galla-placidia",
+   "folio": null,
+   "size_px": [
+    1800,
+    1700
+   ],
+   "tile": true,
+   "tile_mm_print": 46,
+   "description": "Плитка без шва: белая розетка-колесо в центре, оранжевые розетки с зелёным крестом по углам, голубые цветы и золотые крестики на тёмной лазури. Перспектива свода снята, шов проложен по настоящему соседнему повтору (ничего не дорисовано).",
+   "use": "фон шапки сайта, обложки, поля листка вокруг светлой панели (вариант mozaika)",
+   "density": "rich",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "mozaika/galla-rozetki-fon.jpg",
+    "bez-fona": "mozaika/galla-rozetki-fon_bez-fona.webp",
+    "chistyj": "mozaika/sloi/galla-rozetki-fon_chistyj.webp"
+   }
+  },
+  {
+   "id": "mozaika-galla-rozetka",
+   "file": "mozaika/galla-rozetka.png",
+   "kind": "vignette",
+   "role": "vignette",
+   "also_roles": [
+    "tailpiece"
+   ],
+   "style": "mosaic",
+   "motifs": [
+    "розетка",
+    "колесо"
+   ],
+   "source": "galla-placidia",
+   "folio": null,
+   "size_px": [
+    800,
+    800
+   ],
+   "description": "Одна белая розетка-колесо в золотом кольце с листьями и крестиками, вырезана из плитки, прозрачный фон.",
+   "use": "эмблема над заглавием, концовка, значок сайта",
+   "density": "medium",
+   "scale": "medium"
+  },
+  {
+   "id": "rozetki-galla-placidia",
+   "kit": "borders/rozetki-galla-placidia",
+   "kind": "border",
+   "role": "border",
+   "style": "mosaic",
+   "motifs": [
+    "розетка",
+    "цветок",
+    "лазурь"
+   ],
+   "source": "galla-placidia",
+   "folio": null,
+   "size_px": [
+    1800,
+    700
+   ],
+   "description": "Мозаичная полоса: ряд белых розеток и голубых цветов на лазури (строка плитки). Набор без концов.",
+   "use": "полоса внизу панели, разделитель в варианте mozaika; на сайте: background repeat-x",
+   "note": "Высота от 10 мм, иначе смальта превращается в шум. Собирать через scripts/build_border.py.",
+   "density": "rich",
+   "scale": "medium"
+  }
+ ],
+ "variants": [
+  {
+   "id": "chetyrehlistnik",
+   "letter": "A",
+   "name": "Четырёхлистник",
+   "preview": "assets/previews/variant-chetyrehlistnik.jpg",
+   "uses": [
+    "zastavka-chetyrehlistnik",
+    "istochnik-s-pticami"
+   ],
+   "density": "rich",
+   "note": "заглавие внутри четырёхлистника; торжественно"
+  },
+  {
+   "id": "pascha",
+   "letter": "B",
+   "name": "Пасхальная",
+   "preview": "assets/previews/variant-pascha.jpg",
+   "uses": [
+    "zastavka-pascha",
+    "istochnik-s-pticami"
+   ],
+   "density": "rich",
+   "note": "подлинное греческое заглавие пасхального чтения; только для Пасхи"
+  },
+  {
+   "id": "skromnyj",
+   "letter": "C",
+   "name": "Скромный",
+   "preview": "assets/previews/variant-skromnyj.jpg",
+   "uses": [
+    "istochnik-s-pticami",
+    "cvety-vatgr1156-f2r"
+   ],
+   "density": "light",
+   "note": "виньетка и бордюры; больше места для текста"
+  },
+  {
+   "id": "mozaika",
+   "letter": "D",
+   "name": "Мозаика",
+   "preview": "assets/previews/variant-mozaika.jpg",
+   "uses": [
+    "mozaika-galla-rozetki-fon",
+    "mozaika-galla-rozetka",
+    "rozetki-galla-placidia"
+   ],
+   "density": "rich",
+   "note": "лазурная мозаика по краям, светлая панель в золотой рамке, розетка-эмблема; торжественно, текста немного меньше"
+  }
+ ]
+}

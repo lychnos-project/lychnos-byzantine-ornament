@@ -48,6 +48,17 @@
    "short": "Галла Плацидия, Равенна",
    "credit_ru": "Мозаика: мавзолей Галлы Плацидии, Равенна, V в. Фото: Ввласенко (Wikimedia Commons, CC BY-SA 3.0). Обработка: Lychnos, CC BY-SA 3.0.",
    "credit_en": "Mosaic: Mausoleum of Galla Placidia, Ravenna, 5th c. Photo: Ввласенко (Wikimedia Commons, CC BY-SA 3.0). Processing: Lychnos, CC BY-SA 3.0."
+  },
+  "bnfgr1208": {
+   "manuscript": "Paris. gr. 1208 (Гомилии Иакова Коккиновафского на Богородичные праздники; парная к Vat. gr. 1162)",
+   "century": "XII (ок. 1125–1150)",
+   "period": "Comnenian",
+   "origin": "Константинополь",
+   "repository": "Bibliothèque nationale de France, Département des manuscrits, Grec 1208",
+   "url": "https://gallica.bnf.fr/ark:/12148/btv1b55013447b",
+   "short": "BnF gr. 1208",
+   "credit_ru": "Источник: gallica.bnf.fr / Bibliothèque nationale de France, Grec 1208. Расчистка: Lychnos.",
+   "credit_en": "Source: gallica.bnf.fr / Bibliothèque nationale de France, Grec 1208. Restoration: Lychnos."
   }
  },
  "roles": {
@@ -2912,6 +2923,176 @@
    },
    "letter": null,
    "letter_greek": "Ν"
+  },
+  {
+   "id": "bnfgr1208-f4r-kovrik",
+   "file": "bnfgr1208-f4r-kovrik.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "petal",
+   "motifs": [
+    "древо жизни",
+    "вазон",
+    "птицы",
+    "журавли",
+    "побеги",
+    "деревца"
+   ],
+   "source": "bnfgr1208",
+   "folio": "4r",
+   "size_px": [
+    2120,
+    880
+   ],
+   "description": "ковровая заставка к слову 1 (Иаков Коккиновафский), л. 4r, с деревцами по сторонам",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "bnfgr1208-f4r-kovrik.png",
+    "chistyj": "sloi/bnfgr1208-f4r-kovrik_chistyj.webp",
+    "kraski": "sloi/bnfgr1208-f4r-kovrik_kraski.png"
+   },
+   "folio_url": "https://gallica.bnf.fr/ark:/12148/btv1b55013447b/f19.item"
+  },
+  {
+   "id": "bnfgr1208-f30r-kovrik",
+   "file": "bnfgr1208-f30r-kovrik.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "interlace",
+   "motifs": [
+    "плетёнка",
+    "сердцевидные звенья",
+    "крины",
+    "пальметты",
+    "шевроны"
+   ],
+   "source": "bnfgr1208",
+   "folio": "30r",
+   "size_px": [
+    1780,
+    680
+   ],
+   "description": "ковровая заставка к слову 2 (Иаков Коккиновафский), л. 30r: геометрическая плетёнка из сердцевидных звеньев",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "bnfgr1208-f30r-kovrik.png",
+    "chistyj": "sloi/bnfgr1208-f30r-kovrik_chistyj.webp",
+    "kraski": "sloi/bnfgr1208-f30r-kovrik_kraski.png"
+   },
+   "folio_url": "https://gallica.bnf.fr/ark:/12148/btv1b55013447b/f71.item"
+  },
+  {
+   "id": "bnfgr1208-f74r-kovrik",
+   "file": "bnfgr1208-f74r-kovrik.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "petal",
+   "motifs": [
+    "медальоны",
+    "розетки",
+    "ромбы",
+    "пальметты",
+    "крины"
+   ],
+   "source": "bnfgr1208",
+   "folio": "74r",
+   "size_px": [
+    1720,
+    670
+   ],
+   "description": "ковровая заставка к слову 3, л. 74r: розетки в кругах и пальметты в ромбической сетке",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "bnfgr1208-f74r-kovrik.png",
+    "chistyj": "sloi/bnfgr1208-f74r-kovrik_chistyj.webp",
+    "kraski": "sloi/bnfgr1208-f74r-kovrik_kraski.png"
+   },
+   "folio_url": "https://gallica.bnf.fr/ark:/12148/btv1b55013447b/f159.item"
+  },
+  {
+   "id": "bnfgr1208-f110r-kovrik",
+   "file": "bnfgr1208-f110r-kovrik.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "vine",
+   "motifs": [
+    "лоза",
+    "птицы",
+    "львы",
+    "сирены",
+    "зайцы",
+    "медальоны"
+   ],
+   "source": "bnfgr1208",
+   "folio": "110r",
+   "size_px": [
+    1700,
+    680
+   ],
+   "description": "ковровая заставка к слову 4, л. 110r: лоза-спираль с птицами в медальонах, львами, сиренами и зайцами",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "bnfgr1208-f110r-kovrik.png",
+    "chistyj": "sloi/bnfgr1208-f110r-kovrik_chistyj.webp",
+    "kraski": "sloi/bnfgr1208-f110r-kovrik_kraski.png"
+   },
+   "folio_url": "https://gallica.bnf.fr/ark:/12148/btv1b55013447b/f235.item"
+  },
+  {
+   "id": "bnfgr1208-f150r-kovrik",
+   "file": "bnfgr1208-f150r-kovrik.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "petal",
+   "motifs": [
+    "медальоны",
+    "розетки",
+    "крестоцвет",
+    "пальметты",
+    "рамка в рамке"
+   ],
+   "source": "bnfgr1208",
+   "folio": "150r",
+   "size_px": [
+    1760,
+    720
+   ],
+   "description": "ковровая заставка к слову 5, л. 150r: цепь медальонов вокруг поля с крестоцветами",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "bnfgr1208-f150r-kovrik.png",
+    "chistyj": "sloi/bnfgr1208-f150r-kovrik_chistyj.webp",
+    "kraski": "sloi/bnfgr1208-f150r-kovrik_kraski.png"
+   },
+   "folio_url": "https://gallica.bnf.fr/ark:/12148/btv1b55013447b/f315.item"
+  },
+  {
+   "id": "bnfgr1208-f182r-kovrik",
+   "file": "bnfgr1208-f182r-kovrik.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "petal",
+   "motifs": [
+    "лоза",
+    "медальоны",
+    "птицы",
+    "пальметты",
+    "кайма"
+   ],
+   "source": "bnfgr1208",
+   "folio": "182r",
+   "size_px": [
+    1750,
+    710
+   ],
+   "description": "ковровая заставка к слову 6, л. 182r: побеги в медальонах с птицами, кайма с пальметтами",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "bnfgr1208-f182r-kovrik.png",
+    "chistyj": "sloi/bnfgr1208-f182r-kovrik_chistyj.webp",
+    "kraski": "sloi/bnfgr1208-f182r-kovrik_kraski.png"
+   },
+   "folio_url": "https://gallica.bnf.fr/ark:/12148/btv1b55013447b/f379.item"
   }
  ],
  "variants": [

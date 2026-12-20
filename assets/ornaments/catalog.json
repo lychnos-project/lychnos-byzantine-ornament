@@ -68,6 +68,33 @@
    "repository": "Biblioteca Apostolica Vaticana",
    "url": "https://digi.vatlib.it/view/MSS_Urb.gr.2",
    "short": "Vat. Urb. gr. 2"
+  },
+  "barbgr449": {
+   "manuscript": "Barb. gr. 449 (Тетраевангелие)",
+   "century": "XII (середина)",
+   "period": "Comnenian",
+   "origin": "Константинополь",
+   "repository": "Biblioteca Apostolica Vaticana",
+   "url": "https://digi.vatlib.it/view/MSS_Barb.gr.449",
+   "short": "Barb. gr. 449"
+  },
+  "vatgr1155": {
+   "manuscript": "Vat. gr. 1155 (Евангелие-лекционарий)",
+   "century": "XIII",
+   "period": "Palaiologan",
+   "origin": "",
+   "repository": "Biblioteca Apostolica Vaticana",
+   "url": "https://digi.vatlib.it/view/MSS_Vat.gr.1155",
+   "short": "Vat. gr. 1155"
+  },
+  "vatgr354": {
+   "manuscript": "Vat. gr. 354 (Евангелие 949 г.)",
+   "century": "X (949)",
+   "period": "Macedonian",
+   "origin": "Константинополь",
+   "repository": "Biblioteca Apostolica Vaticana",
+   "url": "https://digi.vatlib.it/view/MSS_Vat.gr.354",
+   "short": "Vat. gr. 354"
   }
  },
  "roles": {
@@ -3495,6 +3522,483 @@
     "svezhiy": "urbgr2-f21r-drevo-R.png",
     "chistyj": "sloi/urbgr2-f21r-drevo-R_chistyj.webp",
     "kraski": "sloi/urbgr2-f21r-drevo-R_kraski.png"
+   }
+  },
+  {
+   "id": "barb449-f4r-kanon",
+   "file": "barb449-f4r-kanon.png",
+   "kind": "frame",
+   "role": "frame",
+   "style": "vine",
+   "motifs": [
+    "аркада",
+    "цапли",
+    "побеги",
+    "колонны",
+    "лунеты"
+   ],
+   "source": "barbgr449",
+   "folio": "4r",
+   "size_px": [
+    1650,
+    980
+   ],
+   "description": "канонная таблица: две цапли на арке, багряная арка и золотой узор на синем, лунеты пустые (канон на л. 4r)",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "barb449-f4r-kanon.png",
+    "chistyj": "sloi/barb449-f4r-kanon_chistyj.webp",
+    "kraski": "sloi/barb449-f4r-kanon_kraski.png"
+   }
+  },
+  {
+   "id": "barb449-f119r-bukvica-E",
+   "file": "barb449-f119r-bukvica-E.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "Ε",
+    "птица"
+   ],
+   "source": "barbgr449",
+   "folio": "119r",
+   "size_px": [
+    460,
+    860
+   ],
+   "description": "зооморфная Ε (Ἐπειδήπερ) начала Евангелия от Луки: красная, с головой птицы",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "barb449-f119r-bukvica-E.png",
+    "chistyj": "sloi/barb449-f119r-bukvica-E_chistyj.webp",
+    "kraski": "sloi/barb449-f119r-bukvica-E_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1155-f49v-bukvica-n22",
+   "file": "vatgr1155-f49v-bukvica-n22.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "Τ",
+    "фигурная буквица",
+    "красная"
+   ],
+   "source": "vatgr1155",
+   "folio": "49v",
+   "size_px": [
+    706,
+    1224
+   ],
+   "description": "красная буквица Τ (Τῷ καιρῷ ἐκείνῳ), змеевидный стебель с чёрно-зелёной перекладиной; Лекционарий",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1155-f49v-bukvica-n22.png",
+    "chistyj": "sloi/vatgr1155-f49v-bukvica-n22_chistyj.webp",
+    "kraski": "sloi/vatgr1155-f49v-bukvica-n22_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1155-f71v-bukvica-n24",
+   "file": "vatgr1155-f71v-bukvica-n24.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "Τ",
+    "фигурная буквица",
+    "красная"
+   ],
+   "source": "vatgr1155",
+   "folio": "71v",
+   "size_px": [
+    660,
+    1106
+   ],
+   "description": "красная буквица Τ (Τῷ καιρῷ ἐκείνῳ), змеевидный стебель, ветвящийся внизу; Лекционарий",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1155-f71v-bukvica-n24.png",
+    "chistyj": "sloi/vatgr1155-f71v-bukvica-n24_chistyj.webp",
+    "kraski": "sloi/vatgr1155-f71v-bukvica-n24_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1155-f78v-bukvica-n27",
+   "file": "vatgr1155-f78v-bukvica-n27.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "Τ",
+    "фигурная буквица",
+    "красная"
+   ],
+   "source": "vatgr1155",
+   "folio": "78v",
+   "size_px": [
+    682,
+    1200
+   ],
+   "description": "красная буквица Τ (Τῷ καιρῷ ἐκείνῳ), простая цветочная перекладина; Лекционарий",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1155-f78v-bukvica-n27.png",
+    "chistyj": "sloi/vatgr1155-f78v-bukvica-n27_chistyj.webp",
+    "kraski": "sloi/vatgr1155-f78v-bukvica-n27_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1155-f100v-bukvica-n33",
+   "file": "vatgr1155-f100v-bukvica-n33.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "Τ",
+    "фигурная буквица",
+    "красная"
+   ],
+   "source": "vatgr1155",
+   "folio": "100v",
+   "size_px": [
+    612,
+    966
+   ],
+   "description": "красная буквица Τ (Τῷ καιρῷ ἐκείνῳ), чёрно-синяя узорная перекладина; Лекционарий",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1155-f100v-bukvica-n33.png",
+    "chistyj": "sloi/vatgr1155-f100v-bukvica-n33_chistyj.webp",
+    "kraski": "sloi/vatgr1155-f100v-bukvica-n33_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1155-f103v-bukvica-n34",
+   "file": "vatgr1155-f103v-bukvica-n34.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "Τ",
+    "фигурная буквица",
+    "красная"
+   ],
+   "source": "vatgr1155",
+   "folio": "103v",
+   "size_px": [
+    660,
+    942
+   ],
+   "description": "красная буквица Τ (Τῷ καιρῷ ἐκείνῳ), стебель в виде птицы с чёрной перекладиной; Лекционарий",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1155-f103v-bukvica-n34.png",
+    "chistyj": "sloi/vatgr1155-f103v-bukvica-n34_chistyj.webp",
+    "kraski": "sloi/vatgr1155-f103v-bukvica-n34_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1155-f117v-bukvica-n36",
+   "file": "vatgr1155-f117v-bukvica-n36.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "зооморфная буквица",
+    "птица",
+    "красная"
+   ],
+   "source": "vatgr1155",
+   "folio": "117v",
+   "size_px": [
+    822,
+    1014
+   ],
+   "description": "зооморфная красная буквица: птица с растительным навершием; Лекционарий",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1155-f117v-bukvica-n36.png",
+    "chistyj": "sloi/vatgr1155-f117v-bukvica-n36_chistyj.webp",
+    "kraski": "sloi/vatgr1155-f117v-bukvica-n36_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1155-f124v-bukvica-n38",
+   "file": "vatgr1155-f124v-bukvica-n38.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "зооморфная буквица",
+    "птица",
+    "красная"
+   ],
+   "source": "vatgr1155",
+   "folio": "124v",
+   "size_px": [
+    916,
+    1224
+   ],
+   "description": "зооморфная красная буквица: птица с растительным навершием; Лекционарий",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1155-f124v-bukvica-n38.png",
+    "chistyj": "sloi/vatgr1155-f124v-bukvica-n38_chistyj.webp",
+    "kraski": "sloi/vatgr1155-f124v-bukvica-n38_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1155-f140v-bukvica-n41",
+   "file": "vatgr1155-f140v-bukvica-n41.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "Τ",
+    "фигурная буквица",
+    "красная"
+   ],
+   "source": "vatgr1155",
+   "folio": "140v",
+   "size_px": [
+    706,
+    1106
+   ],
+   "description": "красная буквица Τ (Τῷ καιρῷ ἐκείνῳ), стебель в виде птицы на длинных ногах; Лекционарий",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1155-f140v-bukvica-n41.png",
+    "chistyj": "sloi/vatgr1155-f140v-bukvica-n41_chistyj.webp",
+    "kraski": "sloi/vatgr1155-f140v-bukvica-n41_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1155-f150v-bukvica-n42",
+   "file": "vatgr1155-f150v-bukvica-n42.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "Τ",
+    "фигурная буквица",
+    "красная"
+   ],
+   "source": "vatgr1155",
+   "folio": "150v",
+   "size_px": [
+    706,
+    1316
+   ],
+   "description": "красная буквица Τ (Τῷ καιρῷ ἐκείνῳ), змеевидный стебель с раздвоенным концом; Лекционарий",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1155-f150v-bukvica-n42.png",
+    "chistyj": "sloi/vatgr1155-f150v-bukvica-n42_chistyj.webp",
+    "kraski": "sloi/vatgr1155-f150v-bukvica-n42_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr1155-f96r-zastavka",
+   "file": "vatgr1155-f96r-zastavka.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "petal",
+   "motifs": [
+    "заставка",
+    "плита",
+    "птицы",
+    "красная"
+   ],
+   "source": "vatgr1155",
+   "folio": "96r",
+   "size_px": [
+    1050,
+    450
+   ],
+   "description": "заставка-плита: красно-синий узор из лепестков и сердцевидных листьев на светлом фоне, птицы по краю (Лекционарий)",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "vatgr1155-f96r-zastavka.png",
+    "chistyj": "sloi/vatgr1155-f96r-zastavka_chistyj.webp",
+    "kraski": "sloi/vatgr1155-f96r-zastavka_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr354-f1v-medalion",
+   "file": "vatgr354-f1v-medalion.png",
+   "kind": "vignette",
+   "role": "vignette",
+   "style": "petal",
+   "motifs": [
+    "медальон",
+    "зверь",
+    "круг"
+   ],
+   "source": "vatgr354",
+   "folio": "1v",
+   "size_px": [
+    826,
+    826
+   ],
+   "description": "Медальон канонной таблицы (Евангелие 949 г.): грифон. Тонкий рисунок красным, золото и лазурь.",
+   "scale": "medium",
+   "layers": {
+    "svezhiy": "vatgr354-f1v-medalion.png",
+    "chistyj": "sloi/vatgr354-f1v-medalion_chistyj.webp",
+    "kraski": "sloi/vatgr354-f1v-medalion_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr354-f2v-medalion",
+   "file": "vatgr354-f2v-medalion.png",
+   "kind": "vignette",
+   "role": "vignette",
+   "style": "petal",
+   "motifs": [
+    "медальон",
+    "зверь",
+    "круг"
+   ],
+   "source": "vatgr354",
+   "folio": "2v",
+   "size_px": [
+    834,
+    834
+   ],
+   "description": "Медальон канонной таблицы (Евангелие 949 г.): грифон и заяц. Тонкий рисунок красным, золото и лазурь.",
+   "scale": "medium",
+   "layers": {
+    "svezhiy": "vatgr354-f2v-medalion.png",
+    "chistyj": "sloi/vatgr354-f2v-medalion_chistyj.webp",
+    "kraski": "sloi/vatgr354-f2v-medalion_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr354-f3r-medalion",
+   "file": "vatgr354-f3r-medalion.png",
+   "kind": "vignette",
+   "role": "vignette",
+   "style": "petal",
+   "motifs": [
+    "медальон",
+    "зверь",
+    "круг"
+   ],
+   "source": "vatgr354",
+   "folio": "3r",
+   "size_px": [
+    802,
+    802
+   ],
+   "description": "Медальон канонной таблицы (Евангелие 949 г.): грифон. Тонкий рисунок красным, золото и лазурь.",
+   "scale": "medium",
+   "layers": {
+    "svezhiy": "vatgr354-f3r-medalion.png",
+    "chistyj": "sloi/vatgr354-f3r-medalion_chistyj.webp",
+    "kraski": "sloi/vatgr354-f3r-medalion_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr354-f3v-medalion",
+   "file": "vatgr354-f3v-medalion.png",
+   "kind": "vignette",
+   "role": "vignette",
+   "style": "petal",
+   "motifs": [
+    "медальон",
+    "зверь",
+    "круг"
+   ],
+   "source": "vatgr354",
+   "folio": "3v",
+   "size_px": [
+    828,
+    828
+   ],
+   "description": "Медальон канонной таблицы (Евангелие 949 г.): олень с птицей и светильником. Тонкий рисунок красным, золото и лазурь.",
+   "scale": "medium",
+   "layers": {
+    "svezhiy": "vatgr354-f3v-medalion.png",
+    "chistyj": "sloi/vatgr354-f3v-medalion_chistyj.webp",
+    "kraski": "sloi/vatgr354-f3v-medalion_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr354-f4r-medalion",
+   "file": "vatgr354-f4r-medalion.png",
+   "kind": "vignette",
+   "role": "vignette",
+   "style": "petal",
+   "motifs": [
+    "медальон",
+    "зверь",
+    "круг"
+   ],
+   "source": "vatgr354",
+   "folio": "4r",
+   "size_px": [
+    806,
+    806
+   ],
+   "description": "Медальон канонной таблицы (Евангелие 949 г.): олень с птицей. Тонкий рисунок красным, золото и лазурь.",
+   "scale": "medium",
+   "layers": {
+    "svezhiy": "vatgr354-f4r-medalion.png",
+    "chistyj": "sloi/vatgr354-f4r-medalion_chistyj.webp",
+    "kraski": "sloi/vatgr354-f4r-medalion_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr354-f4v-medalion",
+   "file": "vatgr354-f4v-medalion.png",
+   "kind": "vignette",
+   "role": "vignette",
+   "style": "petal",
+   "motifs": [
+    "медальон",
+    "зверь",
+    "круг"
+   ],
+   "source": "vatgr354",
+   "folio": "4v",
+   "size_px": [
+    832,
+    832
+   ],
+   "description": "Медальон канонной таблицы (Евангелие 949 г.): слон. Тонкий рисунок красным, золото и лазурь.",
+   "scale": "medium",
+   "layers": {
+    "svezhiy": "vatgr354-f4v-medalion.png",
+    "chistyj": "sloi/vatgr354-f4v-medalion_chistyj.webp",
+    "kraski": "sloi/vatgr354-f4v-medalion_kraski.png"
+   }
+  },
+  {
+   "id": "vatgr354-f5r-medalion",
+   "file": "vatgr354-f5r-medalion.png",
+   "kind": "vignette",
+   "role": "vignette",
+   "style": "petal",
+   "motifs": [
+    "медальон",
+    "зверь",
+    "круг"
+   ],
+   "source": "vatgr354",
+   "folio": "5r",
+   "size_px": [
+    794,
+    794
+   ],
+   "description": "Медальон канонной таблицы (Евангелие 949 г.): слон. Тонкий рисунок красным, золото и лазурь.",
+   "scale": "medium",
+   "layers": {
+    "svezhiy": "vatgr354-f5r-medalion.png",
+    "chistyj": "sloi/vatgr354-f5r-medalion_chistyj.webp",
+    "kraski": "sloi/vatgr354-f5r-medalion_kraski.png"
    }
   }
  ],

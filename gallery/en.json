@@ -98,6 +98,21 @@
    "manuscript": "Vat. Urb. gr. 2 (Gospels of John II Komnenos)",
    "century": "12th c. (c. 1122–1142)",
    "origin": "Constantinople"
+  },
+  "barbgr449": {
+   "manuscript": "Barb. gr. 449 (Tetraevangelion)",
+   "century": "mid-12th c.",
+   "origin": "Constantinople"
+  },
+  "vatgr1155": {
+   "manuscript": "Vat. gr. 1155 (Gospel lectionary)",
+   "century": "13th c.",
+   "origin": ""
+  },
+  "vatgr354": {
+   "manuscript": "Vat. gr. 354 (Gospels dated 949)",
+   "century": "10th c. (949)",
+   "origin": "Constantinople"
   }
  },
  "motifs": {
@@ -186,7 +201,16 @@
   "угловые букеты": "corner sprays",
   "угловые наконечники": "corner finials",
   "четырёхлистники": "quatrefoils",
-  "чешуя": "scale pattern"
+  "чешуя": "scale pattern",
+  "Ε": "Epsilon",
+  "Τ": "Tau",
+  "заставка": "headpiece",
+  "зооморфная буквица": "zoomorphic initial",
+  "красная": "red",
+  "лунеты": "lunettes",
+  "плита": "panel",
+  "фигурная буквица": "figured initial",
+  "цапли": "herons"
  },
  "text": {
   "Большая заставка: золотое поле с растительным узором, птицы у источника жизни, угловые побеги, колонки. В центре пустой четырёхлистник для своего заглавия.": "Large headpiece: a gold field with plant scrolls, birds at the Fountain of Life, corner sprays, columns. An empty quatrefoil in the centre holds your own title.",
@@ -297,6 +321,22 @@
   "рамка-страница с полем-четырёхлистником, побеги на золоте (письмо Евсевия к Карпиану)": "Full-page frame with a quatrefoil field, shoots on gold (Letter of Eusebius to Carpianus)",
   "рамка-страница: золотая сетка с синими и красными кринами, поле-четырёхлистник": "Full-page frame: gold lattice with blue and red lilies, quatrefoil field",
   "рамка-страница: лепестковая «чешуя» и четыре медальона с кринами по углам": "Full-page frame: petal “scales” and four medallions with lilies at the corners",
-  "фигурная буквица Β (В) начала Евангелия от Матфея «Βίβλος γενέσεως»: стоящая фигура в царском облачении и цветущий побег": "Figural initial Β opening the Gospel of Matthew (“Βίβλος γενέσεως”): a standing figure in imperial dress and a flowering shoot"
+  "фигурная буквица Β (В) начала Евангелия от Матфея «Βίβλος γενέσεως»: стоящая фигура в царском облачении и цветущий побег": "Figural initial Β opening the Gospel of Matthew (“Βίβλος γενέσεως”): a standing figure in imperial dress and a flowering shoot",
+  "заставка-плита: красно-синий узор из лепестков и сердцевидных листьев на светлом фоне, птицы по краю (Лекционарий)": "Panel headpiece: a red and blue pattern of petals and heart-shaped leaves on a light ground, birds along the edge (lectionary).",
+  "зооморфная Ε (Ἐπειδήπερ) начала Евангелия от Луки: красная, с головой птицы": "Zoomorphic epsilon (Ἐπειδήπερ) opening the Gospel of Luke: red, with a bird's head.",
+  "зооморфная красная буквица: птица с растительным навершием; Лекционарий": "Zoomorphic red initial: a bird crowned with foliage (lectionary).",
+  "канонная таблица: две цапли на арке, багряная арка и золотой узор на синем, лунеты пустые (канон на л. 4r)": "Canon table arcade: two herons on the arch, a crimson arch and gold pattern on blue; the lunettes are empty for your own text (canon table, f. 4r).",
+  "красная буквица Τ (Τῷ καιρῷ ἐκείνῳ), змеевидный стебель с раздвоенным концом; Лекционарий": "Red initial tau (Τῷ καιρῷ ἐκείνῳ), a serpentine stem with a forked end (lectionary).",
+  "красная буквица Τ (Τῷ καιρῷ ἐκείνῳ), змеевидный стебель с чёрно-зелёной перекладиной; Лекционарий": "Red initial tau (Τῷ καιρῷ ἐκείνῳ), a serpentine stem with a black-and-green crossbar (lectionary).",
+  "красная буквица Τ (Τῷ καιρῷ ἐκείνῳ), змеевидный стебель, ветвящийся внизу; Лекционарий": "Red initial tau (Τῷ καιρῷ ἐκείνῳ), a serpentine stem branching at the foot (lectionary).",
+  "красная буквица Τ (Τῷ καιρῷ ἐκείνῳ), простая цветочная перекладина; Лекционарий": "Red initial tau (Τῷ καιρῷ ἐκείνῳ), a plain floral crossbar (lectionary).",
+  "красная буквица Τ (Τῷ καιρῷ ἐκείνῳ), стебель в виде птицы на длинных ногах; Лекционарий": "Red initial tau (Τῷ καιρῷ ἐκείνῳ), a stem shaped like a long-legged bird (lectionary).",
+  "красная буквица Τ (Τῷ καιρῷ ἐκείνῳ), стебель в виде птицы с чёрной перекладиной; Лекционарий": "Red initial tau (Τῷ καιρῷ ἐκείνῳ), a stem shaped like a bird with a black crossbar (lectionary).",
+  "красная буквица Τ (Τῷ καιρῷ ἐκείνῳ), чёрно-синяя узорная перекладина; Лекционарий": "Red initial tau (Τῷ καιρῷ ἐκείνῳ), a black-and-blue patterned crossbar (lectionary).",
+  "Медальон канонной таблицы (Евангелие 949 г.): грифон и заяц. Тонкий рисунок красным, золото и лазурь.": "Medallion from a canon table (Gospels of 949): a griffin and a hare. Fine red line drawing with gold and lapis blue.",
+  "Медальон канонной таблицы (Евангелие 949 г.): грифон. Тонкий рисунок красным, золото и лазурь.": "Medallion from a canon table (Gospels of 949): a griffin. Fine red line drawing with gold and lapis blue.",
+  "Медальон канонной таблицы (Евангелие 949 г.): олень с птицей и светильником. Тонкий рисунок красным, золото и лазурь.": "Medallion from a canon table (Gospels of 949): a stag with a bird and a lamp stand. Fine red line drawing with gold and lapis blue.",
+  "Медальон канонной таблицы (Евангелие 949 г.): олень с птицей. Тонкий рисунок красным, золото и лазурь.": "Medallion from a canon table (Gospels of 949): a stag with a bird. Fine red line drawing with gold and lapis blue.",
+  "Медальон канонной таблицы (Евангелие 949 г.): слон. Тонкий рисунок красным, золото и лазурь.": "Medallion from a canon table (Gospels of 949): an elephant. Fine red line drawing with gold and lapis blue."
  }
 }

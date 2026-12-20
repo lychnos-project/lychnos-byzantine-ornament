@@ -59,6 +59,15 @@
    "short": "BnF gr. 1208",
    "credit_ru": "Источник: gallica.bnf.fr / Bibliothèque nationale de France, Grec 1208. Расчистка: Lychnos.",
    "credit_en": "Source: gallica.bnf.fr / Bibliothèque nationale de France, Grec 1208. Restoration: Lychnos."
+  },
+  "urbgr2": {
+   "manuscript": "Vat. Urb. gr. 2 (Четвероевангелие Иоанна II Комнина)",
+   "century": "XII (ок. 1122–1142)",
+   "period": "Comnenian",
+   "origin": "Константинополь",
+   "repository": "Biblioteca Apostolica Vaticana",
+   "url": "https://digi.vatlib.it/view/MSS_Urb.gr.2",
+   "short": "Vat. Urb. gr. 2"
   }
  },
  "roles": {
@@ -3093,6 +3102,453 @@
     "kraski": "sloi/bnfgr1208-f182r-kovrik_kraski.png"
    },
    "folio_url": "https://gallica.bnf.fr/ark:/12148/btv1b55013447b/f379.item"
+  },
+  {
+   "id": "urbgr2-f4r-ramka",
+   "file": "urbgr2-f4r-ramka.png",
+   "kind": "frame",
+   "role": "frame",
+   "style": "vine",
+   "motifs": [
+    "побеги",
+    "аканф",
+    "четырёхлистник",
+    "угловые наконечники"
+   ],
+   "source": "urbgr2",
+   "folio": "4r",
+   "size_px": [
+    1780,
+    2360
+   ],
+   "description": "рамка-страница с полем-четырёхлистником, побеги на золоте (письмо Евсевия к Карпиану)",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "urbgr2-f4r-ramka.png",
+    "chistyj": "sloi/urbgr2-f4r-ramka_chistyj.webp",
+    "kraski": "sloi/urbgr2-f4r-ramka_kraski.png"
+   },
+   "use": "рамка страницы: поле пустое, в него ставится свой текст"
+  },
+  {
+   "id": "urbgr2-f4v-ramka",
+   "file": "urbgr2-f4v-ramka.png",
+   "kind": "frame",
+   "role": "frame",
+   "style": "petal",
+   "motifs": [
+    "сетка",
+    "крины",
+    "трилистники",
+    "четырёхлистник",
+    "угловые наконечники"
+   ],
+   "source": "urbgr2",
+   "folio": "4v",
+   "size_px": [
+    1860,
+    2400
+   ],
+   "description": "рамка-страница: золотая сетка с синими и красными кринами, поле-четырёхлистник",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "urbgr2-f4v-ramka.png",
+    "chistyj": "sloi/urbgr2-f4v-ramka_chistyj.webp",
+    "kraski": "sloi/urbgr2-f4v-ramka_kraski.png"
+   },
+   "use": "рамка страницы: поле пустое, в него ставится свой текст"
+  },
+  {
+   "id": "urbgr2-f5v-ramka",
+   "file": "urbgr2-f5v-ramka.png",
+   "kind": "frame",
+   "role": "frame",
+   "style": "petal",
+   "motifs": [
+    "чешуя",
+    "лепестки",
+    "медальоны",
+    "крины",
+    "угловые наконечники"
+   ],
+   "source": "urbgr2",
+   "folio": "5v",
+   "size_px": [
+    1780,
+    2320
+   ],
+   "description": "рамка-страница: лепестковая «чешуя» и четыре медальона с кринами по углам",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "urbgr2-f5v-ramka.png",
+    "chistyj": "sloi/urbgr2-f5v-ramka_chistyj.webp",
+    "kraski": "sloi/urbgr2-f5v-ramka_kraski.png"
+   },
+   "use": "рамка страницы: поле пустое, в него ставится свой текст"
+  },
+  {
+   "id": "urbgr2-f6v-ramka",
+   "file": "urbgr2-f6v-ramka.png",
+   "kind": "frame",
+   "role": "frame",
+   "style": "petal",
+   "motifs": [
+    "сетка",
+    "четырёхлистники",
+    "крест",
+    "угловые наконечники"
+   ],
+   "source": "urbgr2",
+   "folio": "6v",
+   "size_px": [
+    1660,
+    2450
+   ],
+   "description": "рамка-страница с крестообразным полем: сетка с синими четырёхлистниками на золоте",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "urbgr2-f6v-ramka.png",
+    "chistyj": "sloi/urbgr2-f6v-ramka_chistyj.webp",
+    "kraski": "sloi/urbgr2-f6v-ramka_kraski.png"
+   },
+   "use": "рамка страницы: поле пустое, в него ставится свой текст"
+  },
+  {
+   "id": "urbgr2-f7r-kanon",
+   "file": "urbgr2-f7r-kanon.png",
+   "kind": "frame",
+   "role": "frame",
+   "style": "vine",
+   "motifs": [
+    "аркада",
+    "вазоны",
+    "крины",
+    "побеги",
+    "колонны",
+    "капители"
+   ],
+   "source": "urbgr2",
+   "folio": "7r",
+   "size_px": [
+    1900,
+    2220
+   ],
+   "description": "канонная таблица: арка с вазонами и кринами на золоте, багряные колонны (таблица очищена, поле пустое)",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "urbgr2-f7r-kanon.png",
+    "chistyj": "sloi/urbgr2-f7r-kanon_chistyj.webp",
+    "kraski": "sloi/urbgr2-f7r-kanon_kraski.png"
+   },
+   "use": "рамка страницы: поле пустое, в него ставится свой текст"
+  },
+  {
+   "id": "urbgr2-f7v-kanon",
+   "file": "urbgr2-f7v-kanon.png",
+   "kind": "frame",
+   "role": "frame",
+   "style": "vine",
+   "motifs": [
+    "аркада",
+    "побеги",
+    "пальметты",
+    "колонны",
+    "капители"
+   ],
+   "source": "urbgr2",
+   "folio": "7v",
+   "size_px": [
+    1900,
+    2280
+   ],
+   "description": "канонная таблица: арка с побегами и пальметтами, витые колонны «под мрамор»",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "urbgr2-f7v-kanon.png",
+    "chistyj": "sloi/urbgr2-f7v-kanon_chistyj.webp",
+    "kraski": "sloi/urbgr2-f7v-kanon_kraski.png"
+   },
+   "use": "рамка страницы: поле пустое, в него ставится свой текст"
+  },
+  {
+   "id": "urbgr2-f8r-kanon",
+   "file": "urbgr2-f8r-kanon.png",
+   "kind": "frame",
+   "role": "frame",
+   "style": "vine",
+   "motifs": [
+    "аркада",
+    "побеги",
+    "пальметты",
+    "медальоны",
+    "колонны",
+    "капители"
+   ],
+   "source": "urbgr2",
+   "folio": "8r",
+   "size_px": [
+    1870,
+    2390
+   ],
+   "description": "канонная таблица: арка с побегами и пальметтами в медальонах, витые колонны",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "urbgr2-f8r-kanon.png",
+    "chistyj": "sloi/urbgr2-f8r-kanon_chistyj.webp",
+    "kraski": "sloi/urbgr2-f8r-kanon_kraski.png"
+   },
+   "use": "рамка страницы: поле пустое, в него ставится свой текст"
+  },
+  {
+   "id": "urbgr2-f8v-kanon",
+   "file": "urbgr2-f8v-kanon.png",
+   "kind": "frame",
+   "role": "frame",
+   "style": "petal",
+   "motifs": [
+    "аркада",
+    "кружки",
+    "четырёхлистники",
+    "розетка",
+    "медальон",
+    "колонны"
+   ],
+   "source": "urbgr2",
+   "folio": "8v",
+   "size_px": [
+    1820,
+    2370
+   ],
+   "description": "канонная таблица: поле из кружков с четырёхлистниками и большой розеткой, чёрные мраморные колонны",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "urbgr2-f8v-kanon.png",
+    "chistyj": "sloi/urbgr2-f8v-kanon_chistyj.webp",
+    "kraski": "sloi/urbgr2-f8v-kanon_kraski.png"
+   },
+   "use": "рамка страницы: поле пустое, в него ставится свой текст"
+  },
+  {
+   "id": "urbgr2-f9r-kanon",
+   "file": "urbgr2-f9r-kanon.png",
+   "kind": "frame",
+   "role": "frame",
+   "style": "petal",
+   "motifs": [
+    "аркада",
+    "кружки",
+    "четырёхлистники",
+    "крины",
+    "медальон",
+    "колонны"
+   ],
+   "source": "urbgr2",
+   "folio": "9r",
+   "size_px": [
+    1920,
+    2230
+   ],
+   "description": "канонная таблица: поле из кружков и медальон с четырьмя кринами, чёрные колонны",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "urbgr2-f9r-kanon.png",
+    "chistyj": "sloi/urbgr2-f9r-kanon_chistyj.webp",
+    "kraski": "sloi/urbgr2-f9r-kanon_kraski.png"
+   },
+   "use": "рамка страницы: поле пустое, в него ставится свой текст"
+  },
+  {
+   "id": "urbgr2-f10r-kanon",
+   "file": "urbgr2-f10r-kanon.png",
+   "kind": "frame",
+   "role": "frame",
+   "style": "vine",
+   "motifs": [
+    "аркада",
+    "побеги",
+    "пальметты",
+    "четырёхлистники",
+    "колонны"
+   ],
+   "source": "urbgr2",
+   "folio": "10r",
+   "size_px": [
+    1830,
+    2360
+   ],
+   "description": "канонная таблица: арка с пальметтами, кайма из синих четырёхлистников, багряные колонны (дубль: 9v)",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "urbgr2-f10r-kanon.png",
+    "chistyj": "sloi/urbgr2-f10r-kanon_chistyj.webp",
+    "kraski": "sloi/urbgr2-f10r-kanon_kraski.png"
+   },
+   "use": "рамка страницы: поле пустое, в него ставится свой текст"
+  },
+  {
+   "id": "urbgr2-f11r-kanon",
+   "file": "urbgr2-f11r-kanon.png",
+   "kind": "frame",
+   "role": "frame",
+   "style": "petal",
+   "motifs": [
+    "аркада",
+    "сетка",
+    "четырёхлистники",
+    "крины",
+    "медальоны",
+    "колонны"
+   ],
+   "source": "urbgr2",
+   "folio": "11r",
+   "size_px": [
+    1900,
+    2270
+   ],
+   "description": "канонная таблица: золотая сетка с кринами в кругах, чёрные колонны и красные капители (дубль: 10v)",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "urbgr2-f11r-kanon.png",
+    "chistyj": "sloi/urbgr2-f11r-kanon_chistyj.webp",
+    "kraski": "sloi/urbgr2-f11r-kanon_kraski.png"
+   },
+   "use": "рамка страницы: поле пустое, в него ставится свой текст"
+  },
+  {
+   "id": "urbgr2-f11v-kanon",
+   "file": "urbgr2-f11v-kanon.png",
+   "kind": "frame",
+   "role": "frame",
+   "style": "vine",
+   "motifs": [
+    "аркада",
+    "вазоны",
+    "крины",
+    "побеги",
+    "колонны",
+    "капители"
+   ],
+   "source": "urbgr2",
+   "folio": "11v",
+   "size_px": [
+    1920,
+    2220
+   ],
+   "description": "канонная таблица: арка с вазонами и кринами в кругах, красные колонны (последняя таблица)",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "urbgr2-f11v-kanon.png",
+    "chistyj": "sloi/urbgr2-f11v-kanon_chistyj.webp",
+    "kraski": "sloi/urbgr2-f11v-kanon_kraski.png"
+   },
+   "use": "рамка страницы: поле пустое, в него ставится свой текст"
+  },
+  {
+   "id": "urbgr2-f21r-zastavka",
+   "file": "urbgr2-f21r-zastavka.png",
+   "kind": "frame",
+   "role": "frame",
+   "style": "vine",
+   "motifs": [
+    "побеги",
+    "медальоны",
+    "вазоны",
+    "пальметты",
+    "угловые букеты"
+   ],
+   "source": "urbgr2",
+   "folio": "21r",
+   "size_px": [
+    1850,
+    1660
+   ],
+   "description": "рамка евангельской миниатюры (Евангелие от Матфея): побеги-спирали с вазонами в медальонах на золоте, букеты по верхним углам; поле очищено",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "urbgr2-f21r-zastavka.png",
+    "chistyj": "sloi/urbgr2-f21r-zastavka_chistyj.webp",
+    "kraski": "sloi/urbgr2-f21r-zastavka_kraski.png"
+   },
+   "use": "рамка страницы: поле пустое, в него ставится свой текст"
+  },
+  {
+   "id": "urbgr2-f21r-drevo-L",
+   "file": "urbgr2-f21r-drevo-L.png",
+   "kind": "vignette",
+   "role": "vignette",
+   "style": "vine",
+   "motifs": [
+    "древо",
+    "крин",
+    "вазон"
+   ],
+   "source": "urbgr2",
+   "folio": "21r",
+   "size_px": [
+    174,
+    600
+   ],
+   "description": "«древо» на поле слева от миниатюры: вазон с крином",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "urbgr2-f21r-drevo-L.png",
+    "chistyj": "sloi/urbgr2-f21r-drevo-L_chistyj.webp",
+    "kraski": "sloi/urbgr2-f21r-drevo-L_kraski.png"
+   }
+  },
+  {
+   "id": "urbgr2-f21r-drevo-R",
+   "file": "urbgr2-f21r-drevo-R.png",
+   "kind": "vignette",
+   "role": "vignette",
+   "style": "vine",
+   "motifs": [
+    "древо",
+    "крин",
+    "вазон",
+    "побег"
+   ],
+   "source": "urbgr2",
+   "folio": "21r",
+   "size_px": [
+    294,
+    650
+   ],
+   "description": "«древо» на поле справа от миниатюры: крин на изогнутом стебле",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "urbgr2-f21r-drevo-R.png",
+    "chistyj": "sloi/urbgr2-f21r-drevo-R_chistyj.webp",
+    "kraski": "sloi/urbgr2-f21r-drevo-R_kraski.png"
+   }
+  },
+  {
+   "id": "urbgr2-f21r-bukvica-V",
+   "file": "urbgr2-f21r-bukvica-V.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "vine",
+   "motifs": [
+    "фигура",
+    "император",
+    "побег",
+    "крины"
+   ],
+   "source": "urbgr2",
+   "folio": "21r",
+   "size_px": [
+    380,
+    880
+   ],
+   "description": "фигурная буквица Β (В) начала Евангелия от Матфея «Βίβλος γενέσεως»: стоящая фигура в царском облачении и цветущий побег",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "urbgr2-f21r-bukvica-V.png",
+    "chistyj": "sloi/urbgr2-f21r-bukvica-V_chistyj.webp",
+    "kraski": "sloi/urbgr2-f21r-bukvica-V_kraski.png"
+   },
+   "letter": "В",
+   "letter_greek": "Β"
   }
  ],
  "variants": [

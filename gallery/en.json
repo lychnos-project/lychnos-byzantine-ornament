@@ -93,6 +93,11 @@
    "manuscript": "Paris. gr. 1208 (Homilies of James of Kokkinobaphos on the feasts of the Theotokos; companion to Vat. gr. 1162)",
    "century": "12th c. (c. 1125–1150)",
    "origin": "Constantinople"
+  },
+  "urbgr2": {
+   "manuscript": "Vat. Urb. gr. 2 (Gospels of John II Komnenos)",
+   "century": "12th c. (c. 1122–1142)",
+   "origin": "Constantinople"
   }
  },
  "motifs": {
@@ -123,8 +128,8 @@
   "крест": "cross",
   "крестики": "small crosses",
   "крестоцвет": "cruciform flower",
-  "крин": "krinon",
-  "крины": "krina",
+  "крин": "lily (krinon)",
+  "крины": "lilies (krina)",
   "круг": "circle",
   "круги": "circles",
   "лазурь": "lapis",
@@ -155,7 +160,7 @@
   "ромбы": "lozenges",
   "рука": "hand",
   "сердцевидные звенья": "heart-shaped links",
-  "сетка": "grid",
+  "сетка": "lattice",
   "сирена": "siren",
   "сирены": "sirens",
   "сплетение": "interweaving",
@@ -167,7 +172,21 @@
   "цветки": "flowers",
   "цветок": "flower",
   "четырёхлистник": "quatrefoil",
-  "шевроны": "chevrons"
+  "шевроны": "chevrons",
+  "аканф": "acanthus",
+  "аркада": "arcade",
+  "вазоны": "vases",
+  "древо": "tree",
+  "император": "emperor",
+  "капители": "capitals",
+  "колонны": "columns",
+  "кружки": "circles",
+  "лепестки": "petals",
+  "трилистники": "trefoils",
+  "угловые букеты": "corner sprays",
+  "угловые наконечники": "corner finials",
+  "четырёхлистники": "quatrefoils",
+  "чешуя": "scale pattern"
  },
  "text": {
   "Большая заставка: золотое поле с растительным узором, птицы у источника жизни, угловые побеги, колонки. В центре пустой четырёхлистник для своего заглавия.": "Large headpiece: a gold field with plant scrolls, birds at the Fountain of Life, corner sprays, columns. An empty quatrefoil in the centre holds your own title.",
@@ -261,6 +280,23 @@
   "ковровая заставка к слову 3, л. 74r: розетки в кругах и пальметты в ромбической сетке": "carpet headpiece to Homily 3, fol. 74r: rosettes in circles and palmettes in a lozenge grid",
   "ковровая заставка к слову 4, л. 110r: лоза-спираль с птицами в медальонах, львами, сиренами и зайцами": "carpet headpiece to Homily 4, fol. 110r: spiral vine with birds in medallions, lions, sirens and hares",
   "ковровая заставка к слову 5, л. 150r: цепь медальонов вокруг поля с крестоцветами": "carpet headpiece to Homily 5, fol. 150r: a chain of medallions around a field of cruciform flowers",
-  "ковровая заставка к слову 6, л. 182r: побеги в медальонах с птицами, кайма с пальметтами": "carpet headpiece to Homily 6, fol. 182r: shoots in medallions with birds, a border of palmettes"
+  "ковровая заставка к слову 6, л. 182r: побеги в медальонах с птицами, кайма с пальметтами": "carpet headpiece to Homily 6, fol. 182r: shoots in medallions with birds, a border of palmettes",
+  "«древо» на поле слева от миниатюры: вазон с крином": "Margin “tree” left of the miniature: a vase with a lily",
+  "«древо» на поле справа от миниатюры: крин на изогнутом стебле": "Margin “tree” right of the miniature: a lily on a curving stem",
+  "канонная таблица: арка с вазонами и кринами в кругах, красные колонны (последняя таблица)": "Canon table: arch with vases and lilies in roundels, red columns (the last table)",
+  "канонная таблица: арка с вазонами и кринами на золоте, багряные колонны (таблица очищена, поле пустое)": "Canon table: arch with vases and lilies on gold, crimson columns (table removed, field left empty)",
+  "канонная таблица: арка с пальметтами, кайма из синих четырёхлистников, багряные колонны (дубль: 9v)": "Canon table: arch with palmettes, a band of blue quatrefoils, crimson columns (twin: 9v)",
+  "канонная таблица: арка с побегами и пальметтами в медальонах, витые колонны": "Canon table: arch with shoots and palmettes in medallions, veined columns",
+  "канонная таблица: арка с побегами и пальметтами, витые колонны «под мрамор»": "Canon table: arch with shoots and palmettes, marbled columns",
+  "канонная таблица: золотая сетка с кринами в кругах, чёрные колонны и красные капители (дубль: 10v)": "Canon table: gold lattice with lilies in circles, black columns and red capitals (twin: 10v)",
+  "канонная таблица: поле из кружков и медальон с четырьмя кринами, чёрные колонны": "Canon table: a field of circles and a medallion with four lilies, black columns",
+  "канонная таблица: поле из кружков с четырёхлистниками и большой розеткой, чёрные мраморные колонны": "Canon table: a field of circles with quatrefoils and a large rosette, black marble columns",
+  "рамка евангельской миниатюры (Евангелие от Матфея): побеги-спирали с вазонами в медальонах на золоте, букеты по верхним углам; поле очищено": "Frame of the evangelist miniature (Gospel of Matthew): spiral shoots with vases in medallions on gold, sprays at the upper corners; the field is cleared",
+  "рамка страницы: поле пустое, в него ставится свой текст": "page frame: the field is empty, put your own text in it",
+  "рамка-страница с крестообразным полем: сетка с синими четырёхлистниками на золоте": "Full-page frame with a cross-shaped field: lattice with blue quatrefoils on gold",
+  "рамка-страница с полем-четырёхлистником, побеги на золоте (письмо Евсевия к Карпиану)": "Full-page frame with a quatrefoil field, shoots on gold (Letter of Eusebius to Carpianus)",
+  "рамка-страница: золотая сетка с синими и красными кринами, поле-четырёхлистник": "Full-page frame: gold lattice with blue and red lilies, quatrefoil field",
+  "рамка-страница: лепестковая «чешуя» и четыре медальона с кринами по углам": "Full-page frame: petal “scales” and four medallions with lilies at the corners",
+  "фигурная буквица Β (В) начала Евангелия от Матфея «Βίβλος γενέσεως»: стоящая фигура в царском облачении и цветущий побег": "Figural initial Β opening the Gospel of Matthew (“Βίβλος γενέσεως”): a standing figure in imperial dress and a flowering shoot"
  }
 }

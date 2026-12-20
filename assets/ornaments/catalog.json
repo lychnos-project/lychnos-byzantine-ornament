@@ -3472,31 +3472,6 @@
    "use": "рамка страницы: поле пустое, в него ставится свой текст"
   },
   {
-   "id": "urbgr2-f21r-drevo-L",
-   "file": "urbgr2-f21r-drevo-L.png",
-   "kind": "vignette",
-   "role": "vignette",
-   "style": "vine",
-   "motifs": [
-    "древо",
-    "крин",
-    "вазон"
-   ],
-   "source": "urbgr2",
-   "folio": "21r",
-   "size_px": [
-    174,
-    600
-   ],
-   "description": "«древо» на поле слева от миниатюры: вазон с крином",
-   "scale": "small",
-   "layers": {
-    "svezhiy": "urbgr2-f21r-drevo-L.png",
-    "chistyj": "sloi/urbgr2-f21r-drevo-L_chistyj.webp",
-    "kraski": "sloi/urbgr2-f21r-drevo-L_kraski.png"
-   }
-  },
-  {
    "id": "urbgr2-f21r-drevo-R",
    "file": "urbgr2-f21r-drevo-R.png",
    "kind": "vignette",
@@ -3521,34 +3496,6 @@
     "chistyj": "sloi/urbgr2-f21r-drevo-R_chistyj.webp",
     "kraski": "sloi/urbgr2-f21r-drevo-R_kraski.png"
    }
-  },
-  {
-   "id": "urbgr2-f21r-bukvica-V",
-   "file": "urbgr2-f21r-bukvica-V.png",
-   "kind": "initial",
-   "role": "initial",
-   "style": "vine",
-   "motifs": [
-    "фигура",
-    "император",
-    "побег",
-    "крины"
-   ],
-   "source": "urbgr2",
-   "folio": "21r",
-   "size_px": [
-    380,
-    880
-   ],
-   "description": "фигурная буквица Β (В) начала Евангелия от Матфея «Βίβλος γενέσεως»: стоящая фигура в царском облачении и цветущий побег",
-   "scale": "small",
-   "layers": {
-    "svezhiy": "urbgr2-f21r-bukvica-V.png",
-    "chistyj": "sloi/urbgr2-f21r-bukvica-V_chistyj.webp",
-    "kraski": "sloi/urbgr2-f21r-bukvica-V_kraski.png"
-   },
-   "letter": "В",
-   "letter_greek": "Β"
   }
  ],
  "variants": [

@@ -4000,6 +4000,59 @@
     "chistyj": "sloi/vatgr354-f5r-medalion_chistyj.webp",
     "kraski": "sloi/vatgr354-f5r-medalion_kraski.png"
    }
+  },
+  {
+   "id": "vatgr1155-f2r-zastavka",
+   "file": "vatgr1155-f2r-zastavka.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "petal",
+   "motifs": [
+    "заставка",
+    "ковёр",
+    "круги",
+    "крест",
+    "птицы"
+   ],
+   "source": "vatgr1155",
+   "folio": "2r",
+   "size_px": [
+    1800,
+    720
+   ],
+   "description": "заставка-ковёр с крестом: золотая сетка кругов с синими и красными цветами, птицы и побеги на концах; левый край потёрт",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "vatgr1155-f2r-zastavka.png",
+    "chistyj": "sloi/vatgr1155-f2r-zastavka_chistyj.webp",
+    "kraski": "sloi/vatgr1155-f2r-zastavka_kraski.png"
+   }
+  },
+  {
+   "id": "barb449-f4v-kanon",
+   "file": "barb449-f4v-kanon.png",
+   "kind": "frame",
+   "role": "frame",
+   "style": "vine",
+   "motifs": [
+    "аркада",
+    "журавли",
+    "побеги",
+    "лунеты"
+   ],
+   "source": "barbgr449",
+   "folio": "4v",
+   "size_px": [
+    1650,
+    1000
+   ],
+   "description": "канонная таблица: два журавля на двойной арке, золотой узор на синем с розовыми листьями",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "barb449-f4v-kanon.png",
+    "chistyj": "sloi/barb449-f4v-kanon_chistyj.webp",
+    "kraski": "sloi/barb449-f4v-kanon_kraski.png"
+   }
   }
  ],
  "variants": [

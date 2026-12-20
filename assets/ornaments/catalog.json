@@ -1157,6 +1157,1761 @@
    "note": "Высота от 10 мм, иначе смальта превращается в шум. Собирать через scripts/build_border.py.",
    "density": "rich",
    "scale": "medium"
+  },
+  {
+   "id": "vatgr1162-f59v-bukvica-E",
+   "file": "vatgr1162-f59v-bukvica-E.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "псы",
+    "заяц",
+    "охота"
+   ],
+   "source": "vatgr1162",
+   "folio": "59v",
+   "size_px": [
+    306,
+    620
+   ],
+   "description": "Є из двух охотничьих псов и зайца",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f59v-bukvica-E.png",
+    "chistyj": "sloi/vatgr1162-f59v-bukvica-E_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f59v-bukvica-E_kraski.png"
+   },
+   "letter": "Є"
+  },
+  {
+   "id": "vatgr1162-f41r-bukvica-grifon",
+   "file": "vatgr1162-f41r-bukvica-grifon.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "грифон",
+    "заяц"
+   ],
+   "source": "vatgr1162",
+   "folio": "41r",
+   "size_px": [
+    250,
+    360
+   ],
+   "description": "зооморфная буквица: грифон на подставке с зайцем (буква не определена)",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f41r-bukvica-grifon.png",
+    "chistyj": "sloi/vatgr1162-f41r-bukvica-grifon_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f41r-bukvica-grifon_kraski.png"
+   },
+   "letter": null,
+   "also_roles": [
+    "vignette"
+   ]
+  },
+  {
+   "id": "vatgr1162-f35r-bukvica-W",
+   "file": "vatgr1162-f35r-bukvica-W.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "орёл",
+    "ω"
+   ],
+   "source": "vatgr1162",
+   "folio": "35r",
+   "size_px": [
+    300,
+    340
+   ],
+   "description": "ω с орлом внутри",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f35r-bukvica-W.png",
+    "chistyj": "sloi/vatgr1162-f35r-bukvica-W_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f35r-bukvica-W_kraski.png"
+   },
+   "letter": "Ѡ",
+   "letter_greek": "ω"
+  },
+  {
+   "id": "vatgr1162-f115v-bukvica-W",
+   "file": "vatgr1162-f115v-bukvica-W.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "орёл",
+    "ω"
+   ],
+   "source": "vatgr1162",
+   "folio": "115v",
+   "size_px": [
+    300,
+    280
+   ],
+   "description": "ω с орлом внутри (вариант)",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f115v-bukvica-W.png",
+    "chistyj": "sloi/vatgr1162-f115v-bukvica-W_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f115v-bukvica-W_kraski.png"
+   },
+   "letter": "Ѡ",
+   "letter_greek": "ω"
+  },
+  {
+   "id": "vatgr1162-f118r-bukvica-M",
+   "file": "vatgr1162-f118r-bukvica-M.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "грифоны",
+    "переплетённые шеи"
+   ],
+   "source": "vatgr1162",
+   "folio": "118r",
+   "size_px": [
+    300,
+    220
+   ],
+   "description": "два грифона с переплетёнными шеями (вероятно Μ) Буква определена предположительно.",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f118r-bukvica-M.png",
+    "chistyj": "sloi/vatgr1162-f118r-bukvica-M_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f118r-bukvica-M_kraski.png"
+   },
+   "letter": "М",
+   "letter_greek": "Μ"
+  },
+  {
+   "id": "vatgr1162-f170r-bukvica-grifon",
+   "file": "vatgr1162-f170r-bukvica-grifon.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "грифон"
+   ],
+   "source": "vatgr1162",
+   "folio": "170r",
+   "size_px": [
+    320,
+    308
+   ],
+   "description": "зооморфная буквица: крылатый грифон на подставке (буква не определена)",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f170r-bukvica-grifon.png",
+    "chistyj": "sloi/vatgr1162-f170r-bukvica-grifon_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f170r-bukvica-grifon_kraski.png"
+   },
+   "letter": null,
+   "also_roles": [
+    "vignette"
+   ]
+  },
+  {
+   "id": "vatgr1162-f149r-bukvica-A",
+   "file": "vatgr1162-f149r-bukvica-A.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "птица"
+   ],
+   "source": "vatgr1162",
+   "folio": "149r",
+   "size_px": [
+    192,
+    420
+   ],
+   "description": "Α из птицы",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f149r-bukvica-A.png",
+    "chistyj": "sloi/vatgr1162-f149r-bukvica-A_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f149r-bukvica-A_kraski.png"
+   },
+   "letter": "А",
+   "letter_greek": "Α"
+  },
+  {
+   "id": "vatgr1162-f190r-bukvica-A",
+   "file": "vatgr1162-f190r-bukvica-A.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "птица"
+   ],
+   "source": "vatgr1162",
+   "folio": "190r",
+   "size_px": [
+    276,
+    360
+   ],
+   "description": "Α с птицей",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f190r-bukvica-A.png",
+    "chistyj": "sloi/vatgr1162-f190r-bukvica-A_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f190r-bukvica-A_kraski.png"
+   },
+   "letter": "А",
+   "letter_greek": "Α"
+  },
+  {
+   "id": "vatgr1162-f166r-bukvica-K",
+   "file": "vatgr1162-f166r-bukvica-K.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "павлин"
+   ],
+   "source": "vatgr1162",
+   "folio": "166r",
+   "size_px": [
+    218,
+    400
+   ],
+   "description": "Κ с павлином",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f166r-bukvica-K.png",
+    "chistyj": "sloi/vatgr1162-f166r-bukvica-K_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f166r-bukvica-K_kraski.png"
+   },
+   "letter": "К",
+   "letter_greek": "Κ"
+  },
+  {
+   "id": "vatgr1162-f76v-bukvica-E",
+   "file": "vatgr1162-f76v-bukvica-E.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "лазурь",
+    "розетка",
+    "побеги"
+   ],
+   "source": "vatgr1162",
+   "folio": "76v",
+   "size_px": [
+    300,
+    540
+   ],
+   "description": "Є лазурная с розеткой и побегами",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f76v-bukvica-E.png",
+    "chistyj": "sloi/vatgr1162-f76v-bukvica-E_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f76v-bukvica-E_kraski.png"
+   },
+   "letter": "Є"
+  },
+  {
+   "id": "vatgr1162-f144v-bukvica-F",
+   "file": "vatgr1162-f144v-bukvica-F.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "круг",
+    "крест",
+    "побеги"
+   ],
+   "source": "vatgr1162",
+   "folio": "144v",
+   "size_px": [
+    304,
+    510
+   ],
+   "description": "Φ (круг с крестом и усиками)",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f144v-bukvica-F.png",
+    "chistyj": "sloi/vatgr1162-f144v-bukvica-F_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f144v-bukvica-F_kraski.png"
+   },
+   "letter": "Ф",
+   "letter_greek": "Φ"
+  },
+  {
+   "id": "vatgr1162-f57v-bukvica-D",
+   "file": "vatgr1162-f57v-bukvica-D.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "узел",
+    "плетение"
+   ],
+   "source": "vatgr1162",
+   "folio": "57v",
+   "size_px": [
+    260,
+    328
+   ],
+   "description": "δ-узел (плетёная буквица)",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f57v-bukvica-D.png",
+    "chistyj": "sloi/vatgr1162-f57v-bukvica-D_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f57v-bukvica-D_kraski.png"
+   },
+   "letter": null,
+   "letter_greek": "δ"
+  },
+  {
+   "id": "vatgr1162-f8v-bukvica-T",
+   "file": "vatgr1162-f8v-bukvica-T.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "пальметты",
+    "завитки"
+   ],
+   "source": "vatgr1162",
+   "folio": "8v",
+   "size_px": [
+    290,
+    434
+   ],
+   "description": "Τ с завитками",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f8v-bukvica-T.png",
+    "chistyj": "sloi/vatgr1162-f8v-bukvica-T_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f8v-bukvica-T_kraski.png"
+   },
+   "letter": "Т",
+   "letter_greek": "Τ"
+  },
+  {
+   "id": "vatgr1162-f130v-bukvica-Y",
+   "file": "vatgr1162-f130v-bukvica-Y.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "пальметта"
+   ],
+   "source": "vatgr1162",
+   "folio": "130v",
+   "size_px": [
+    340,
+    520
+   ],
+   "description": "Υ с завитками",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f130v-bukvica-Y.png",
+    "chistyj": "sloi/vatgr1162-f130v-bukvica-Y_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f130v-bukvica-Y_kraski.png"
+   },
+   "letter": "У",
+   "letter_greek": "Υ"
+  },
+  {
+   "id": "vatgr1162-f156v-bukvica-O",
+   "file": "vatgr1162-f156v-bukvica-O.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "венок",
+    "цветки"
+   ],
+   "source": "vatgr1162",
+   "folio": "156v",
+   "size_px": [
+    316,
+    400
+   ],
+   "description": "Ο-венок с цветками",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f156v-bukvica-O.png",
+    "chistyj": "sloi/vatgr1162-f156v-bukvica-O_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f156v-bukvica-O_kraski.png"
+   },
+   "letter": "О",
+   "letter_greek": "Ο"
+  },
+  {
+   "id": "vatgr1162-f37r-bukvica-sirena",
+   "file": "vatgr1162-f37r-bukvica-sirena.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "сирена",
+    "дракон"
+   ],
+   "source": "vatgr1162",
+   "folio": "37r",
+   "size_px": [
+    320,
+    300
+   ],
+   "description": "сирена и дракон (буква не определена)",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f37r-bukvica-sirena.png",
+    "chistyj": "sloi/vatgr1162-f37r-bukvica-sirena_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f37r-bukvica-sirena_kraski.png"
+   },
+   "letter": null,
+   "also_roles": [
+    "vignette"
+   ]
+  },
+  {
+   "id": "vatgr1162-f30v-bukvica-drakon",
+   "file": "vatgr1162-f30v-bukvica-drakon.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "дракон",
+    "змей"
+   ],
+   "source": "vatgr1162",
+   "folio": "30v",
+   "size_px": [
+    290,
+    370
+   ],
+   "description": "крылатый зверь со змеиным хвостом (буква не определена)",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f30v-bukvica-drakon.png",
+    "chistyj": "sloi/vatgr1162-f30v-bukvica-drakon_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f30v-bukvica-drakon_kraski.png"
+   },
+   "letter": null,
+   "also_roles": [
+    "vignette"
+   ]
+  },
+  {
+   "id": "vatgr1162-f147r-bukvica-T",
+   "file": "vatgr1162-f147r-bukvica-T.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "фигура",
+    "птица"
+   ],
+   "source": "vatgr1162",
+   "folio": "147r",
+   "size_px": [
+    304,
+    550
+   ],
+   "description": "Τ/Γ, перекладина с фигуркой",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f147r-bukvica-T.png",
+    "chistyj": "sloi/vatgr1162-f147r-bukvica-T_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f147r-bukvica-T_kraski.png"
+   },
+   "letter": "Т",
+   "letter_greek": "Τ"
+  },
+  {
+   "id": "vatgr1162-f11v-bukvica-T",
+   "file": "vatgr1162-f11v-bukvica-T.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "11v",
+   "size_px": [
+    354,
+    390
+   ],
+   "description": "Τ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f11v-bukvica-T.png",
+    "chistyj": "sloi/vatgr1162-f11v-bukvica-T_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f11v-bukvica-T_kraski.png"
+   },
+   "letter": "Т",
+   "letter_greek": "Τ"
+  },
+  {
+   "id": "vatgr1162-f29r-bukvica-A",
+   "file": "vatgr1162-f29r-bukvica-A.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "29r",
+   "size_px": [
+    416,
+    334
+   ],
+   "description": "Α орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f29r-bukvica-A.png",
+    "chistyj": "sloi/vatgr1162-f29r-bukvica-A_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f29r-bukvica-A_kraski.png"
+   },
+   "letter": "А",
+   "letter_greek": "Α"
+  },
+  {
+   "id": "vatgr1162-f36v-bukvica-W",
+   "file": "vatgr1162-f36v-bukvica-W.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "36v",
+   "size_px": [
+    364,
+    354
+   ],
+   "description": "ω орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f36v-bukvica-W.png",
+    "chistyj": "sloi/vatgr1162-f36v-bukvica-W_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f36v-bukvica-W_kraski.png"
+   },
+   "letter": "Ѡ",
+   "letter_greek": "ω"
+  },
+  {
+   "id": "vatgr1162-f38v-bukvica-W",
+   "file": "vatgr1162-f38v-bukvica-W.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "38v",
+   "size_px": [
+    376,
+    284
+   ],
+   "description": "ω орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f38v-bukvica-W.png",
+    "chistyj": "sloi/vatgr1162-f38v-bukvica-W_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f38v-bukvica-W_kraski.png"
+   },
+   "letter": "Ѡ",
+   "letter_greek": "ω"
+  },
+  {
+   "id": "vatgr1162-f43r-bukvica-Th",
+   "file": "vatgr1162-f43r-bukvica-Th.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "43r",
+   "size_px": [
+    326,
+    314
+   ],
+   "description": "Θ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f43r-bukvica-Th.png",
+    "chistyj": "sloi/vatgr1162-f43r-bukvica-Th_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f43r-bukvica-Th_kraski.png"
+   },
+   "letter": "Ѳ",
+   "letter_greek": "Θ"
+  },
+  {
+   "id": "vatgr1162-f44v-bukvica-K",
+   "file": "vatgr1162-f44v-bukvica-K.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "44v",
+   "size_px": [
+    276,
+    404
+   ],
+   "description": "Κ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f44v-bukvica-K.png",
+    "chistyj": "sloi/vatgr1162-f44v-bukvica-K_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f44v-bukvica-K_kraski.png"
+   },
+   "letter": "К",
+   "letter_greek": "Κ"
+  },
+  {
+   "id": "vatgr1162-f46v-bukvica-A",
+   "file": "vatgr1162-f46v-bukvica-A.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "46v",
+   "size_px": [
+    320,
+    384
+   ],
+   "description": "Α орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f46v-bukvica-A.png",
+    "chistyj": "sloi/vatgr1162-f46v-bukvica-A_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f46v-bukvica-A_kraski.png"
+   },
+   "letter": "А",
+   "letter_greek": "Α"
+  },
+  {
+   "id": "vatgr1162-f48v-bukvica-W",
+   "file": "vatgr1162-f48v-bukvica-W.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "48v",
+   "size_px": [
+    352,
+    298
+   ],
+   "description": "ω орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f48v-bukvica-W.png",
+    "chistyj": "sloi/vatgr1162-f48v-bukvica-W_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f48v-bukvica-W_kraski.png"
+   },
+   "letter": "Ѡ",
+   "letter_greek": "ω"
+  },
+  {
+   "id": "vatgr1162-f50v-bukvica-T",
+   "file": "vatgr1162-f50v-bukvica-T.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "50v",
+   "size_px": [
+    316,
+    364
+   ],
+   "description": "Τ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f50v-bukvica-T.png",
+    "chistyj": "sloi/vatgr1162-f50v-bukvica-T_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f50v-bukvica-T_kraski.png"
+   },
+   "letter": "Т",
+   "letter_greek": "Τ"
+  },
+  {
+   "id": "vatgr1162-f62v-bukvica-C",
+   "file": "vatgr1162-f62v-bukvica-C.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "62v",
+   "size_px": [
+    380,
+    328
+   ],
+   "description": "С орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f62v-bukvica-C.png",
+    "chistyj": "sloi/vatgr1162-f62v-bukvica-C_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f62v-bukvica-C_kraski.png"
+   },
+   "letter": "С"
+  },
+  {
+   "id": "vatgr1162-f64r-bukvica-T",
+   "file": "vatgr1162-f64r-bukvica-T.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "64r",
+   "size_px": [
+    414,
+    474
+   ],
+   "description": "Τ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f64r-bukvica-T.png",
+    "chistyj": "sloi/vatgr1162-f64r-bukvica-T_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f64r-bukvica-T_kraski.png"
+   },
+   "letter": "Т",
+   "letter_greek": "Τ"
+  },
+  {
+   "id": "vatgr1162-f65r-bukvica-W",
+   "file": "vatgr1162-f65r-bukvica-W.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "65r",
+   "size_px": [
+    338,
+    384
+   ],
+   "description": "ω орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f65r-bukvica-W.png",
+    "chistyj": "sloi/vatgr1162-f65r-bukvica-W_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f65r-bukvica-W_kraski.png"
+   },
+   "letter": "Ѡ",
+   "letter_greek": "ω"
+  },
+  {
+   "id": "vatgr1162-f67v-bukvica-C",
+   "file": "vatgr1162-f67v-bukvica-C.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "67v",
+   "size_px": [
+    280,
+    334
+   ],
+   "description": "С орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f67v-bukvica-C.png",
+    "chistyj": "sloi/vatgr1162-f67v-bukvica-C_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f67v-bukvica-C_kraski.png"
+   },
+   "letter": "С"
+  },
+  {
+   "id": "vatgr1162-f68v-bukvica-E",
+   "file": "vatgr1162-f68v-bukvica-E.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "68v",
+   "size_px": [
+    364,
+    368
+   ],
+   "description": "Є орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f68v-bukvica-E.png",
+    "chistyj": "sloi/vatgr1162-f68v-bukvica-E_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f68v-bukvica-E_kraski.png"
+   },
+   "letter": "Є"
+  },
+  {
+   "id": "vatgr1162-f74v-bukvica-K",
+   "file": "vatgr1162-f74v-bukvica-K.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "74v",
+   "size_px": [
+    254,
+    402
+   ],
+   "description": "Κ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f74v-bukvica-K.png",
+    "chistyj": "sloi/vatgr1162-f74v-bukvica-K_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f74v-bukvica-K_kraski.png"
+   },
+   "letter": "К",
+   "letter_greek": "Κ"
+  },
+  {
+   "id": "vatgr1162-f85r-bukvica-F",
+   "file": "vatgr1162-f85r-bukvica-F.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "85r",
+   "size_px": [
+    346,
+    530
+   ],
+   "description": "Φ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f85r-bukvica-F.png",
+    "chistyj": "sloi/vatgr1162-f85r-bukvica-F_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f85r-bukvica-F_kraski.png"
+   },
+   "letter": "Ф",
+   "letter_greek": "Φ"
+  },
+  {
+   "id": "vatgr1162-f87v-bukvica-K",
+   "file": "vatgr1162-f87v-bukvica-K.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "87v",
+   "size_px": [
+    310,
+    354
+   ],
+   "description": "Κ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f87v-bukvica-K.png",
+    "chistyj": "sloi/vatgr1162-f87v-bukvica-K_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f87v-bukvica-K_kraski.png"
+   },
+   "letter": "К",
+   "letter_greek": "Κ"
+  },
+  {
+   "id": "vatgr1162-f90r-bukvica-O",
+   "file": "vatgr1162-f90r-bukvica-O.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "90r",
+   "size_px": [
+    280,
+    354
+   ],
+   "description": "Ο орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f90r-bukvica-O.png",
+    "chistyj": "sloi/vatgr1162-f90r-bukvica-O_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f90r-bukvica-O_kraski.png"
+   },
+   "letter": "О",
+   "letter_greek": "Ο"
+  },
+  {
+   "id": "vatgr1162-f92r-bukvica-Th",
+   "file": "vatgr1162-f92r-bukvica-Th.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "92r",
+   "size_px": [
+    314,
+    300
+   ],
+   "description": "Θ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f92r-bukvica-Th.png",
+    "chistyj": "sloi/vatgr1162-f92r-bukvica-Th_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f92r-bukvica-Th_kraski.png"
+   },
+   "letter": "Ѳ",
+   "letter_greek": "Θ"
+  },
+  {
+   "id": "vatgr1162-f93v-bukvica-T",
+   "file": "vatgr1162-f93v-bukvica-T.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "93v",
+   "size_px": [
+    340,
+    420
+   ],
+   "description": "Τ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f93v-bukvica-T.png",
+    "chistyj": "sloi/vatgr1162-f93v-bukvica-T_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f93v-bukvica-T_kraski.png"
+   },
+   "letter": "Т",
+   "letter_greek": "Τ"
+  },
+  {
+   "id": "vatgr1162-f94v-bukvica-T",
+   "file": "vatgr1162-f94v-bukvica-T.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "94v",
+   "size_px": [
+    360,
+    500
+   ],
+   "description": "Τ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f94v-bukvica-T.png",
+    "chistyj": "sloi/vatgr1162-f94v-bukvica-T_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f94v-bukvica-T_kraski.png"
+   },
+   "letter": "Т",
+   "letter_greek": "Τ"
+  },
+  {
+   "id": "vatgr1162-f97v-bukvica-K",
+   "file": "vatgr1162-f97v-bukvica-K.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "97v",
+   "size_px": [
+    254,
+    414
+   ],
+   "description": "Κ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f97v-bukvica-K.png",
+    "chistyj": "sloi/vatgr1162-f97v-bukvica-K_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f97v-bukvica-K_kraski.png"
+   },
+   "letter": "К",
+   "letter_greek": "Κ"
+  },
+  {
+   "id": "vatgr1162-f105r-bukvica-F",
+   "file": "vatgr1162-f105r-bukvica-F.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "105r",
+   "size_px": [
+    244,
+    384
+   ],
+   "description": "Φ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f105r-bukvica-F.png",
+    "chistyj": "sloi/vatgr1162-f105r-bukvica-F_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f105r-bukvica-F_kraski.png"
+   },
+   "letter": "Ф",
+   "letter_greek": "Φ"
+  },
+  {
+   "id": "vatgr1162-f105v-bukvica-H",
+   "file": "vatgr1162-f105v-bukvica-H.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "105v",
+   "size_px": [
+    356,
+    408
+   ],
+   "description": "Η орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f105v-bukvica-H.png",
+    "chistyj": "sloi/vatgr1162-f105v-bukvica-H_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f105v-bukvica-H_kraski.png"
+   },
+   "letter": "Н",
+   "letter_greek": "Η"
+  },
+  {
+   "id": "vatgr1162-f108r-bukvica-T",
+   "file": "vatgr1162-f108r-bukvica-T.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "108r",
+   "size_px": [
+    376,
+    414
+   ],
+   "description": "Τ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f108r-bukvica-T.png",
+    "chistyj": "sloi/vatgr1162-f108r-bukvica-T_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f108r-bukvica-T_kraski.png"
+   },
+   "letter": "Т",
+   "letter_greek": "Τ"
+  },
+  {
+   "id": "vatgr1162-f109r-bukvica-A",
+   "file": "vatgr1162-f109r-bukvica-A.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "птица",
+    "завитки"
+   ],
+   "source": "vatgr1162",
+   "folio": "109r",
+   "size_px": [
+    300,
+    514
+   ],
+   "description": "Α с птицей",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f109r-bukvica-A.png",
+    "chistyj": "sloi/vatgr1162-f109r-bukvica-A_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f109r-bukvica-A_kraski.png"
+   },
+   "letter": "А",
+   "letter_greek": "Α"
+  },
+  {
+   "id": "vatgr1162-f113v-bukvica-A",
+   "file": "vatgr1162-f113v-bukvica-A.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "зверь",
+    "заяц"
+   ],
+   "source": "vatgr1162",
+   "folio": "113v",
+   "size_px": [
+    280,
+    404
+   ],
+   "description": "Α со зверьком (заяц?), карабкающимся по букве",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f113v-bukvica-A.png",
+    "chistyj": "sloi/vatgr1162-f113v-bukvica-A_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f113v-bukvica-A_kraski.png"
+   },
+   "letter": "А",
+   "letter_greek": "Α"
+  },
+  {
+   "id": "vatgr1162-f119v-bukvica-K",
+   "file": "vatgr1162-f119v-bukvica-K.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "119v",
+   "size_px": [
+    282,
+    428
+   ],
+   "description": "Κ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f119v-bukvica-K.png",
+    "chistyj": "sloi/vatgr1162-f119v-bukvica-K_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f119v-bukvica-K_kraski.png"
+   },
+   "letter": "К",
+   "letter_greek": "Κ"
+  },
+  {
+   "id": "vatgr1162-f122r-bukvica-A",
+   "file": "vatgr1162-f122r-bukvica-A.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "птица"
+   ],
+   "source": "vatgr1162",
+   "folio": "122r",
+   "size_px": [
+    256,
+    460
+   ],
+   "description": "Α с птицей",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f122r-bukvica-A.png",
+    "chistyj": "sloi/vatgr1162-f122r-bukvica-A_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f122r-bukvica-A_kraski.png"
+   },
+   "letter": "А",
+   "letter_greek": "Α"
+  },
+  {
+   "id": "vatgr1162-f124r-bukvica-E",
+   "file": "vatgr1162-f124r-bukvica-E.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "124r",
+   "size_px": [
+    310,
+    324
+   ],
+   "description": "Є орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f124r-bukvica-E.png",
+    "chistyj": "sloi/vatgr1162-f124r-bukvica-E_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f124r-bukvica-E_kraski.png"
+   },
+   "letter": "Є"
+  },
+  {
+   "id": "vatgr1162-f126r-bukvica-E",
+   "file": "vatgr1162-f126r-bukvica-E.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "126r",
+   "size_px": [
+    336,
+    366
+   ],
+   "description": "Є орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f126r-bukvica-E.png",
+    "chistyj": "sloi/vatgr1162-f126r-bukvica-E_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f126r-bukvica-E_kraski.png"
+   },
+   "letter": "Є"
+  },
+  {
+   "id": "vatgr1162-f127v-bukvica-E",
+   "file": "vatgr1162-f127v-bukvica-E.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "змеи",
+    "плетение"
+   ],
+   "source": "vatgr1162",
+   "folio": "127v",
+   "size_px": [
+    280,
+    580
+   ],
+   "description": "Є из двух змей",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f127v-bukvica-E.png",
+    "chistyj": "sloi/vatgr1162-f127v-bukvica-E_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f127v-bukvica-E_kraski.png"
+   },
+   "letter": "Є"
+  },
+  {
+   "id": "vatgr1162-f137v-bukvica-H",
+   "file": "vatgr1162-f137v-bukvica-H.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "137v",
+   "size_px": [
+    320,
+    394
+   ],
+   "description": "Η орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f137v-bukvica-H.png",
+    "chistyj": "sloi/vatgr1162-f137v-bukvica-H_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f137v-bukvica-H_kraski.png"
+   },
+   "letter": "Н",
+   "letter_greek": "Η"
+  },
+  {
+   "id": "vatgr1162-f139r-bukvica-E",
+   "file": "vatgr1162-f139r-bukvica-E.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "139r",
+   "size_px": [
+    314,
+    328
+   ],
+   "description": "Є орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f139r-bukvica-E.png",
+    "chistyj": "sloi/vatgr1162-f139r-bukvica-E_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f139r-bukvica-E_kraski.png"
+   },
+   "letter": "Є"
+  },
+  {
+   "id": "vatgr1162-f142r-bukvica-W",
+   "file": "vatgr1162-f142r-bukvica-W.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "142r",
+   "size_px": [
+    296,
+    330
+   ],
+   "description": "ω орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f142r-bukvica-W.png",
+    "chistyj": "sloi/vatgr1162-f142r-bukvica-W_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f142r-bukvica-W_kraski.png"
+   },
+   "letter": "Ѡ",
+   "letter_greek": "ω"
+  },
+  {
+   "id": "vatgr1162-f159r-bukvica-W",
+   "file": "vatgr1162-f159r-bukvica-W.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "159r",
+   "size_px": [
+    334,
+    352
+   ],
+   "description": "ω орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f159r-bukvica-W.png",
+    "chistyj": "sloi/vatgr1162-f159r-bukvica-W_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f159r-bukvica-W_kraski.png"
+   },
+   "letter": "Ѡ",
+   "letter_greek": "ω"
+  },
+  {
+   "id": "vatgr1162-f161v-bukvica-H",
+   "file": "vatgr1162-f161v-bukvica-H.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "161v",
+   "size_px": [
+    376,
+    564
+   ],
+   "description": "Η орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f161v-bukvica-H.png",
+    "chistyj": "sloi/vatgr1162-f161v-bukvica-H_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f161v-bukvica-H_kraski.png"
+   },
+   "letter": "Н",
+   "letter_greek": "Η"
+  },
+  {
+   "id": "vatgr1162-f164r-bukvica-O",
+   "file": "vatgr1162-f164r-bukvica-O.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "164r",
+   "size_px": [
+    296,
+    314
+   ],
+   "description": "Ο орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f164r-bukvica-O.png",
+    "chistyj": "sloi/vatgr1162-f164r-bukvica-O_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f164r-bukvica-O_kraski.png"
+   },
+   "letter": "О",
+   "letter_greek": "Ο"
+  },
+  {
+   "id": "vatgr1162-f164v-bukvica-A",
+   "file": "vatgr1162-f164v-bukvica-A.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "зверь"
+   ],
+   "source": "vatgr1162",
+   "folio": "164v",
+   "size_px": [
+    334,
+    568
+   ],
+   "description": "Α со зверьком",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f164v-bukvica-A.png",
+    "chistyj": "sloi/vatgr1162-f164v-bukvica-A_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f164v-bukvica-A_kraski.png"
+   },
+   "letter": "А",
+   "letter_greek": "Α"
+  },
+  {
+   "id": "vatgr1162-f167r-bukvica-T",
+   "file": "vatgr1162-f167r-bukvica-T.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "167r",
+   "size_px": [
+    308,
+    500
+   ],
+   "description": "Τ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f167r-bukvica-T.png",
+    "chistyj": "sloi/vatgr1162-f167r-bukvica-T_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f167r-bukvica-T_kraski.png"
+   },
+   "letter": "Т",
+   "letter_greek": "Τ"
+  },
+  {
+   "id": "vatgr1162-f172r-bukvica-H",
+   "file": "vatgr1162-f172r-bukvica-H.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "172r",
+   "size_px": [
+    298,
+    434
+   ],
+   "description": "Μ орнаментальная (средний элемент свисает сверху)",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f172r-bukvica-H.png",
+    "chistyj": "sloi/vatgr1162-f172r-bukvica-H_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f172r-bukvica-H_kraski.png"
+   },
+   "letter": "М",
+   "letter_greek": "Μ"
+  },
+  {
+   "id": "vatgr1162-f177v-bukvica-K",
+   "file": "vatgr1162-f177v-bukvica-K.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "177v",
+   "size_px": [
+    346,
+    484
+   ],
+   "description": "Κ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f177v-bukvica-K.png",
+    "chistyj": "sloi/vatgr1162-f177v-bukvica-K_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f177v-bukvica-K_kraski.png"
+   },
+   "letter": "К",
+   "letter_greek": "Κ"
+  },
+  {
+   "id": "vatgr1162-f178v-bukvica-F",
+   "file": "vatgr1162-f178v-bukvica-F.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "178v",
+   "size_px": [
+    230,
+    484
+   ],
+   "description": "Φ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f178v-bukvica-F.png",
+    "chistyj": "sloi/vatgr1162-f178v-bukvica-F_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f178v-bukvica-F_kraski.png"
+   },
+   "letter": "Ф",
+   "letter_greek": "Φ"
+  },
+  {
+   "id": "vatgr1162-f179r-bukvica-H",
+   "file": "vatgr1162-f179r-bukvica-H.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "179r",
+   "size_px": [
+    320,
+    390
+   ],
+   "description": "Η орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f179r-bukvica-H.png",
+    "chistyj": "sloi/vatgr1162-f179r-bukvica-H_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f179r-bukvica-H_kraski.png"
+   },
+   "letter": "Н",
+   "letter_greek": "Η"
+  },
+  {
+   "id": "vatgr1162-f182r-bukvica-T",
+   "file": "vatgr1162-f182r-bukvica-T.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "182r",
+   "size_px": [
+    376,
+    486
+   ],
+   "description": "Τ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f182r-bukvica-T.png",
+    "chistyj": "sloi/vatgr1162-f182r-bukvica-T_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f182r-bukvica-T_kraski.png"
+   },
+   "letter": "Т",
+   "letter_greek": "Τ"
+  },
+  {
+   "id": "vatgr1162-f186r-bukvica-K",
+   "file": "vatgr1162-f186r-bukvica-K.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "186r",
+   "size_px": [
+    296,
+    420
+   ],
+   "description": "Κ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f186r-bukvica-K.png",
+    "chistyj": "sloi/vatgr1162-f186r-bukvica-K_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f186r-bukvica-K_kraski.png"
+   },
+   "letter": "К",
+   "letter_greek": "Κ"
+  },
+  {
+   "id": "vatgr1162-f188r-bukvica-T",
+   "file": "vatgr1162-f188r-bukvica-T.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "188r",
+   "size_px": [
+    400,
+    454
+   ],
+   "description": "Τ орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f188r-bukvica-T.png",
+    "chistyj": "sloi/vatgr1162-f188r-bukvica-T_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f188r-bukvica-T_kraski.png"
+   },
+   "letter": "Т",
+   "letter_greek": "Τ"
+  },
+  {
+   "id": "vatgr1162-f188v-bukvica-N",
+   "file": "vatgr1162-f188v-bukvica-N.png",
+   "kind": "initial",
+   "role": "initial",
+   "style": "petal",
+   "motifs": [
+    "завитки",
+    "лазурь",
+    "киноварь"
+   ],
+   "source": "vatgr1162",
+   "folio": "188v",
+   "size_px": [
+    314,
+    414
+   ],
+   "description": "Ν орнаментальная",
+   "scale": "small",
+   "layers": {
+    "svezhiy": "vatgr1162-f188v-bukvica-N.png",
+    "chistyj": "sloi/vatgr1162-f188v-bukvica-N_chistyj.webp",
+    "kraski": "sloi/vatgr1162-f188v-bukvica-N_kraski.png"
+   },
+   "letter": null,
+   "letter_greek": "Ν"
   }
  ],
  "variants": [

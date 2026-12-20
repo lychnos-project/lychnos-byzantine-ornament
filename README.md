@@ -17,7 +17,7 @@
 
 Claude принимает скилл размером до 30 МБ, а библиотека больше. Поэтому скилл для загрузки лёгкий: в нём описание, скрипты, каталог и превью, а полноразмерные картинки он сам скачивает отсюда (`scripts/fetch_assets.py`).
 
-1. Скачайте `lychnos-byzantine-ornament.zip` из раздела [Releases](../../releases) или соберите его сами: `python scripts/make_slim_skill.py`.
+1. Скачайте [lychnos-byzantine-ornament.zip](https://github.com/lychnos-project/lychnos-byzantine-ornament/raw/main/dist/lychnos-byzantine-ornament.zip) (или соберите сами: `python scripts/make_slim_skill.py`).
 2. В Claude: Настройки › Возможности: включите выполнение кода и разрешите загрузку со стандартных сайтов (там есть github.com).
 3. Настройки › Возможности › Навыки (Skills) › Загрузить навык: выберите zip.
 4. Попросите, например: «Сделай приходской листок к Рождеству в лепестковом стиле».

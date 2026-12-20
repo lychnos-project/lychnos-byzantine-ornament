@@ -113,6 +113,13 @@
    "manuscript": "Vat. gr. 354 (Gospels dated 949)",
    "century": "10th c. (949)",
    "origin": "Constantinople"
+  },
+  "bnfsuppgr1397": {
+   "manuscript": "BnF Supplément grec 1397 (Psalter, Ps. 1–76, written in gold)",
+   "century": "late 13th c.",
+   "origin": "Constantinople",
+   "repository": "Bibliothèque nationale de France (acquired 2024)",
+   "credit_ru": "Image source: auction-lot photograph (Gazette Drouot), low resolution."
   }
  },
  "motifs": {
@@ -211,7 +218,8 @@
   "плита": "panel",
   "фигурная буквица": "figured initial",
   "цапли": "herons",
-  "ковёр": "carpet page"
+  "ковёр": "carpet page",
+  "угловые цветы": "corner flowers"
  },
  "text": {
   "Большая заставка: золотое поле с растительным узором, птицы у источника жизни, угловые побеги, колонки. В центре пустой четырёхлистник для своего заглавия.": "Large headpiece: a gold field with plant scrolls, birds at the Fountain of Life, corner sprays, columns. An empty quatrefoil in the centre holds your own title.",
@@ -340,6 +348,7 @@
   "Медальон канонной таблицы (Евангелие 949 г.): олень с птицей. Тонкий рисунок красным, золото и лазурь.": "Medallion from a canon table (Gospels of 949): a stag with a bird. Fine red line drawing with gold and lapis blue.",
   "Медальон канонной таблицы (Евангелие 949 г.): слон. Тонкий рисунок красным, золото и лазурь.": "Medallion from a canon table (Gospels of 949): an elephant. Fine red line drawing with gold and lapis blue.",
   "заставка-ковёр с крестом: золотая сетка кругов с синими и красными цветами, птицы и побеги на концах; левый край потёрт": "Carpet headpiece with a cross: a gold lattice of circles with blue and red flowers, birds and sprays at the ends; the left edge is worn.",
-  "канонная таблица: два журавля на двойной арке, золотой узор на синем с розовыми листьями": "Canon table arcade: two cranes on a double arch, gold pattern on blue with pink leaves."
+  "канонная таблица: два журавля на двойной арке, золотой узор на синем с розовыми листьями": "Canon table arcade: two cranes on a double arch, gold pattern on blue with pink leaves.",
+  "заставка Π с золотым фоном, синими и красными четырёхлистниками, угловые цветы и побеги; поле для заглавия пустое": "Headpiece for a Π: gold ground with blue and red quatrefoils, corner flowers and sprays; the title field is left empty. Taken from a low-resolution auction photograph."
  }
 }

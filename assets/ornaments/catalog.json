@@ -95,6 +95,16 @@
    "repository": "Biblioteca Apostolica Vaticana",
    "url": "https://digi.vatlib.it/view/MSS_Vat.gr.354",
    "short": "Vat. gr. 354"
+  },
+  "bnfsuppgr1397": {
+   "manuscript": "BnF Supplément grec 1397 (Псалтирь, пс. 1–76, золотое письмо)",
+   "century": "XIII (конец)",
+   "period": "Palaiologan",
+   "origin": "Константинополь",
+   "repository": "Bibliothèque nationale de France (приобретена в 2024 г.)",
+   "url": "https://www.gazette-drouot.com/article/un-psautier-byzantin-du-xiiie-c2-a0siecle-pour-la-cour-des-paleologues/52926",
+   "short": "BnF Suppl. gr. 1397",
+   "credit_ru": "Источник изображения: фото аукционного лота (Gazette Drouot), небольшого разрешения."
   }
  },
  "roles": {
@@ -4053,6 +4063,33 @@
     "chistyj": "sloi/barb449-f4v-kanon_chistyj.webp",
     "kraski": "sloi/barb449-f4v-kanon_kraski.png"
    }
+  },
+  {
+   "id": "psalter-zastavka-pi",
+   "file": "psalter-zastavka-pi.png",
+   "kind": "headpiece",
+   "role": "headpiece",
+   "style": "vine",
+   "motifs": [
+    "заставка",
+    "побеги",
+    "четырёхлистники",
+    "угловые цветы"
+   ],
+   "source": "bnfsuppgr1397",
+   "folio": "1r",
+   "size_px": [
+    1440,
+    1080
+   ],
+   "description": "заставка Π с золотым фоном, синими и красными четырёхлистниками, угловые цветы и побеги; поле для заглавия пустое",
+   "scale": "large",
+   "layers": {
+    "svezhiy": "psalter-zastavka-pi.png",
+    "chistyj": "sloi/psalter-zastavka-pi_chistyj.webp",
+    "kraski": "sloi/psalter-zastavka-pi_kraski.png"
+   },
+   "title_box_pct": null
   }
  ],
  "variants": [
